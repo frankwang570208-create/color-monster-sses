@@ -1,0 +1,2810 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>顏色妖怪｜嘉義市宣信國小圖書館・梵谷星空情緒繪本展</title>
+<meta name="description" content="嘉義市宣信國小圖書館（百齡圖書館・社區共讀站）《顏色妖怪》立體繪本介紹與 SEL 情緒探索專頁：以梵谷《星空》油畫色調打造，收錄六個情緒罐子、實拍導讀影片、線上互動教具、五把鑰匙小任務、分齡教案與宣信社區共讀站實景空間介紹。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;700&family=Cinzel+Decorative:wght@700;900&family=Fredoka:wght@500;600;700&family=Noto+Serif+TC:wght@700;900&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Vincent van Gogh "The Starry Night" Palette */
+  --night:#0b1736;        /* Deep Prussian Starry Night Indigo */
+  --night-2:#142b5e;      /* Swirling Cobalt Blue */
+  --lobby:#153069;        /* Rich Ultramarine Twilight */
+  --cobalt:#234f92;       /* Mid Cobalt Brushstroke */
+  --cerulean:#4ea5c7;     /* Swirling Cerulean Sky Eddy */
+  --paper:#f5eedc;        /* Warm Museum Linen Canvas */
+  --paper-2:#ebe0c4;      /* Sunlit Wheatfield Parchment */
+  --card:#fcf8ee;         /* Illuminated Canvas Card */
+  --gold:#f6d04d;         /* Chrome-Lemon Starlight Yellow */
+  --ochre:#e3a222;        /* Golden Ochre Crescent Moon */
+  --gold-deep:#9e490d;    /* Burnt Sienna Ochre (high contrast on linen) */
+  --orange:#e67322;       /* Warm Lantern Amber */
+  --aqua:#4ea5c7;         /* Starry Turquoise */
+  --aqua-light:#a3e4ef;   /* Pale Starry Cyan */
+  --ink:#13213e;          /* Deep Prussian Ink */
+  --ink-soft:#41506e;     /* Muted Slate Cobalt */
+  --on-night:#f9f3e3;     /* Warm Starlight Cream */
+  --on-night-soft:#c8d8ef;/* Soft Moonlit Periwinkle */
+
+  /* Six Color Monster Pigment Tokens (harmonized with Van Gogh oils) */
+  --c-joy:#e8b31a;        /* Chrome Yellow */
+  --c-sad:#2d74c7;        /* Cerulean Rain Blue */
+  --c-anger:#d64527;      /* Vermilion Flame Red */
+  --c-fear:#5b6794;       /* Deep Starry Indigo Shadow */
+  --c-calm:#3c9450;       /* Cypress & Meadow Green */
+  --c-love:#d96292;       /* Rose Madder Pink */
+
+  --serif:"Cinzel Decorative","Noto Serif TC","PMingLiU",serif;
+  --round:"Quicksand","Chiron GoRound TC","Microsoft JhengHei","PingFang TC",sans-serif;
+  --ui:"Fredoka","Chiron GoRound TC","Microsoft JhengHei","PingFang TC",sans-serif;
+
+  --radius:18px;
+  --shadow:0 16px 38px rgba(9,20,48,.16);
+  --shadow-dark:0 22px 52px rgba(4,10,28,.52);
+
+  /* Subtle painterly Van Gogh swirl SVG pattern for dark bands */
+  --swirl-svg:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='220' viewBox='0 0 360 220'%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M-20 75 C40 20, 120 20, 165 72 C205 118, 280 120, 380 58' stroke='%234ea5c7' stroke-opacity='.11' stroke-width='5' stroke-dasharray='18 12'/%3E%3Cpath d='M-10 95 C55 42, 130 45, 172 92 C215 140, 290 138, 375 82' stroke='%23f6d04d' stroke-opacity='.07' stroke-width='3' stroke-dasharray='12 16'/%3E%3Ccircle cx='285' cy='46' r='22' stroke='%23f6d04d' stroke-opacity='.09' stroke-width='2.5' stroke-dasharray='7 7'/%3E%3Ccircle cx='285' cy='46' r='11' stroke='%23f6d04d' stroke-opacity='.13' stroke-width='2' stroke-dasharray='5 5'/%3E%3Ccircle cx='78' cy='168' r='26' stroke='%234ea5c7' stroke-opacity='.09' stroke-width='3' stroke-dasharray='9 8'/%3E%3Cpath d='M10 190 C90 140, 185 155, 255 196 C305 224, 345 190, 380 170' stroke='%23234f92' stroke-opacity='.22' stroke-width='6' stroke-dasharray='22 10'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  margin:0;
+  font:400 17px/1.8 var(--round);
+  color:var(--ink);
+  background:var(--night);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,video{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+
+h1,h2,h3{
+  font-family:var(--serif);
+  font-weight:900;
+  line-height:1.3;
+  margin:0;
+  text-wrap:balance;
+}
+h2{font-size:clamp(30px,4.5vw,44px)}
+h3{font-size:22px}
+p{margin:0}
+.lead{font-size:18px;line-height:1.85;max-width:66ch}
+
+/* ==================== STICKY TOP NAV ==================== */
+nav.topnav{
+  position:sticky;top:0;z-index:80;
+  background:rgba(11,23,54,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(246,208,77,.28);
+}
+.nav-in{
+  max-width:1180px;margin:0 auto;padding:0 20px;
+  height:58px;display:flex;align-items:center;justify-content:space-between;gap:14px;
+}
+.brand{
+  display:flex;align-items:center;gap:10px;
+  font-family:var(--serif);font-weight:900;font-size:19px;
+  color:var(--gold);text-decoration:none;white-space:nowrap;
+  letter-spacing:.04em;
+}
+.brand-star{
+  width:14px;height:14px;flex:none;
+  background:radial-gradient(circle,#fff9cf 15%,var(--gold) 65%,transparent 100%);
+  border-radius:50%;
+  box-shadow:0 0 12px var(--gold), 0 0 0 3px rgba(246,208,77,.2);
+}
+.nav-links{
+  display:flex;align-items:center;gap:3px;list-style:none;margin:0;padding:0;
+  overflow-x:auto;scrollbar-width:none;
+}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{
+  font-family:var(--ui);font-weight:600;font-size:14px;
+  color:var(--on-night-soft);text-decoration:none;
+  padding:8px 10px;border-radius:10px;white-space:nowrap;
+  position:relative;transition:color .2s,background .2s;
+}
+.nav-links a:hover{color:#fff;background:rgba(78,165,199,.14)}
+.nav-links a[aria-current="true"]{color:var(--gold)}
+.nav-links a[aria-current="true"]::after{
+  content:"";position:absolute;left:10px;right:10px;bottom:2px;
+  height:2.5px;border-radius:2px;background:var(--gold);
+}
+
+/* ==================== BAND SYSTEM (VAN GOGH STARRY NIGHT + LINEN) ==================== */
+.band{position:relative;overflow:hidden}
+.band .wrap{
+  position:relative;z-index:2;
+  max-width:1080px;margin:0 auto;
+  padding:clamp(56px,8vw,96px) clamp(18px,4vw,32px);
+  display:grid;gap:34px;
+}
+.band.paper{
+  color:var(--ink);
+  background:
+    radial-gradient(640px 400px at 6% 8%, rgba(246,208,77,.22), transparent 68%),
+    radial-gradient(560px 380px at 94% 88%, rgba(78,165,199,.16), transparent 68%),
+    var(--paper);
+}
+.band.paper2{
+  color:var(--ink);
+  background:
+    radial-gradient(600px 380px at 90% 10%, rgba(227,162,34,.22), transparent 68%),
+    radial-gradient(520px 340px at 8% 90%, rgba(35,79,146,.12), transparent 68%),
+    var(--paper-2);
+}
+.band.nightband{
+  color:var(--on-night);
+  background:
+    var(--swirl-svg),
+    radial-gradient(680px 440px at 86% 16%, rgba(78,165,199,.22), transparent 66%),
+    radial-gradient(560px 380px at 14% 86%, rgba(246,208,77,.16), transparent 66%),
+    linear-gradient(170deg, var(--night-2) 0%, var(--night) 100%);
+}
+.band.lobbyband{
+  color:var(--on-night);
+  background:
+    var(--swirl-svg),
+    radial-gradient(720px 460px at 18% 12%, rgba(246,208,77,.18), transparent 64%),
+    radial-gradient(640px 440px at 88% 84%, rgba(78,165,199,.2), transparent 66%),
+    linear-gradient(165deg, #1a3b7c 0%, var(--lobby) 52%, var(--night) 100%);
+}
+
+.floor{
+  font-family:var(--ui);font-weight:600;font-size:15px;
+  letter-spacing:.08em;margin-bottom:8px;
+}
+.paper .floor,.paper2 .floor{color:var(--gold-deep)}
+.nightband .floor,.lobbyband .floor{color:var(--aqua-light)}
+.paper .lead,.paper2 .lead{color:var(--ink-soft)}
+.nightband .lead,.lobbyband .lead{color:var(--on-night-soft)}
+
+/* ==================== HERO COVER (FULL-BLEED VAN GOGH STARRY NIGHT) ==================== */
+header.hero{
+  position:relative;overflow:hidden;
+  min-height:calc(100vh - 58px);
+  display:flex;align-items:center;
+  background:var(--night);
+  color:var(--on-night);
+}
+.hero-bg{
+  position:absolute;inset:0;z-index:0;
+}
+.hero-bg img{
+  width:100%;height:100%;object-fit:cover;object-position:right center;
+}
+/* Painterly Prussian gradient scrim over the left half for crisp headline readability */
+.hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(90deg, rgba(8,18,44,.90) 0%, rgba(11,24,58,.78) 38%, rgba(11,24,58,.24) 64%, rgba(8,18,44,.08) 100%),
+    linear-gradient(180deg, rgba(8,18,44,.18) 0%, transparent 32%, rgba(11,23,54,.65) 100%);
+}
+/* Twinkling Van Gogh halo stars */
+.stars{position:absolute;inset:0;pointer-events:none;z-index:1}
+.st{
+  position:absolute;width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle,#fffbe0 20%,var(--gold) 55%,transparent 100%);
+  box-shadow:0 0 18px rgba(246,208,77,.85), 0 0 0 5px rgba(246,208,77,.14);
+  animation:haloPulse 4.6s ease-in-out infinite;
+}
+.st:nth-child(1){top:12%;left:6%;width:10px;height:10px;animation-delay:0s}
+.st:nth-child(2){top:20%;left:41%;width:14px;height:14px;animation-delay:1.1s}
+.st:nth-child(3){top:74%;left:5%;width:9px;height:9px;animation-delay:2.0s}
+.st:nth-child(4){top:15%;right:44%;width:12px;height:12px;animation-delay:.7s}
+@keyframes haloPulse{
+  0%,100%{transform:scale(.85);opacity:.45}
+  50%{transform:scale(1.22);opacity:1}
+}
+
+.hero-wrap{
+  position:relative;z-index:2;
+  width:100%;max-width:1160px;margin:0 auto;
+  padding:clamp(46px,7vw,86px) clamp(18px,4vw,34px);
+}
+.hero-in{
+  display:grid;gap:20px;max-width:min(49vw,570px);
+  animation:rise .85s ease both;
+}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.sign{
+  font-family:var(--ui);font-weight:600;font-size:15px;letter-spacing:.07em;
+  color:var(--aqua-light);
+  text-shadow:0 2px 12px rgba(5,12,32,.85);
+}
+.hero h1{
+  font-size:clamp(48px,6vw,78px);
+  letter-spacing:.05em;color:#fffbe8;
+  text-shadow:0 8px 34px rgba(4,10,28,.75);
+}
+.hero h1 .sub{
+  display:block;margin-top:12px;
+  font-size:clamp(19px,2.2vw,26px);font-weight:700;
+  color:var(--gold);letter-spacing:.03em;line-height:1.45;
+  text-shadow:0 4px 18px rgba(4,10,28,.85);
+}
+.core{
+  font-size:17.5px;line-height:1.85;color:#e6eefc;max-width:48ch;
+  text-shadow:0 2px 14px rgba(4,10,28,.75);
+}
+
+/* Brass-plate primary CTA & double-bevel outlined doors */
+.bell{
+  justify-self:start;
+  display:inline-flex;align-items:center;gap:10px;
+  padding:15px 28px;border:none;border-radius:14px;
+  font-family:var(--ui);font-weight:700;font-size:17px;letter-spacing:.04em;
+  color:#1c1404;
+  background:linear-gradient(180deg, #ffe784 0%, var(--gold) 52%, var(--ochre) 100%);
+  box-shadow:
+    inset 0 0 0 2px rgba(255,253,238,.65),
+    inset 0 -3px 0 rgba(120,66,0,.35),
+    0 14px 34px rgba(246,208,77,.35);
+  transition:transform .2s,box-shadow .2s;
+}
+.bell:hover{
+  transform:translateY(-2px);
+  box-shadow:
+    inset 0 0 0 2px rgba(255,253,238,.82),
+    inset 0 -3px 0 rgba(120,66,0,.35),
+    0 18px 40px rgba(246,208,77,.48);
+}
+.doors{display:flex;flex-wrap:wrap;gap:12px}
+.doors a{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 20px;border-radius:12px;text-decoration:none;
+  font-family:var(--ui);font-weight:600;font-size:15.5px;
+  color:var(--gold);background:rgba(11,23,54,.72);backdrop-filter:blur(6px);
+  box-shadow:inset 0 0 0 1.5px var(--gold), inset 0 0 0 4px rgba(246,208,77,.18);
+  transition:background .2s,transform .2s;
+}
+.doors a:hover{background:rgba(246,208,77,.18);transform:translateY(-2px)}
+
+.hero-jars-bar{
+  display:flex;flex-wrap:wrap;gap:8px;padding-top:4px;
+}
+.hjar-pill{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:6px 12px;border-radius:999px;text-decoration:none;
+  font-family:var(--ui);font-size:13.5px;font-weight:600;
+  color:#fff8e6;background:rgba(11,23,54,.75);
+  border:1px solid rgba(246,208,77,.34);backdrop-filter:blur(6px);
+  transition:transform .2s,border-color .2s,background .2s;
+}
+.hjar-pill i{width:10px;height:10px;border-radius:50%;background:var(--jc);box-shadow:0 0 9px var(--jc)}
+.hjar-pill:hover{transform:translateY(-2px);border-color:var(--gold);background:rgba(20,43,94,.92)}
+
+.facts{
+  display:grid;gap:6px;margin-top:4px;padding-top:14px;
+  border-top:1px solid rgba(246,208,77,.28);
+  font-size:15px;color:#dbe8fb;
+  text-shadow:0 2px 10px rgba(4,10,28,.8);
+}
+.facts div{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.facts b{font-family:var(--ui);color:var(--gold);min-width:64px}
+
+/* ==================== STORY & LIBRARY SHOWCASE ==================== */
+.story{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}
+.roles{margin:22px 0 0;display:grid}
+.roles .row{
+  display:grid;grid-template-columns:96px 1fr;gap:14px;
+  padding:14px 0;border-top:1px solid rgba(19,33,62,.16);
+}
+.roles .row:last-child{border-bottom:1px solid rgba(19,33,62,.16)}
+.roles dt{font-family:var(--ui);font-weight:700;color:var(--ink)}
+.roles dd{margin:0;color:var(--ink-soft)}
+
+/* Gilded painterly picture frames */
+figure.photo-card{margin:0;display:grid;gap:10px}
+figure.photo-card .imgbtn{
+  padding:0;border:2px solid rgba(227,162,34,.42);background:var(--night);
+  border-radius:var(--radius);overflow:hidden;position:relative;display:block;width:100%;
+  box-shadow:var(--shadow);transition:transform .25s,border-color .25s;
+}
+figure.photo-card .imgbtn:hover{transform:translateY(-3px);border-color:var(--gold)}
+figure.photo-card .imgbtn::after{
+  content:"🔍 放大檢視";position:absolute;right:12px;bottom:12px;
+  padding:5px 12px;border-radius:999px;
+  font-family:var(--ui);font-size:12.5px;font-weight:600;
+  color:var(--gold);background:rgba(11,23,54,.86);backdrop-filter:blur(4px);
+  border:1px solid rgba(246,208,77,.4);
+  opacity:0;transition:opacity .2s;
+}
+figure.photo-card .imgbtn:hover::after{opacity:1}
+figure.photo-card img{width:100%;height:auto;display:block}
+figure.photo-card.crop169 img{aspect-ratio:16/10;object-fit:cover}
+figcaption{font-size:14.5px;color:var(--ink-soft);line-height:1.65}
+.nightband figcaption,.lobbyband figcaption{color:var(--on-night-soft)}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+
+.library-banner{
+  background:var(--card);border-radius:20px;padding:24px;
+  border:1.5px solid rgba(35,79,146,.18);
+  border-left:5px solid var(--cobalt);
+  box-shadow:var(--shadow);display:grid;gap:18px;
+}
+.library-banner-head{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;
+}
+.lib-link{
+  font-family:var(--ui);font-weight:700;font-size:14.5px;
+  color:var(--gold-deep);text-decoration:underline;text-underline-offset:4px;
+}
+
+/* ==================== VIDEO TRAILER BAND ==================== */
+.trailers{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:stretch}
+.trailer-card{
+  background:rgba(11,23,54,.68);backdrop-filter:blur(6px);
+  border:1.5px solid rgba(246,208,77,.28);
+  border-radius:var(--radius);padding:20px;
+  display:grid;gap:14px;align-content:start;
+  box-shadow:var(--shadow-dark);
+}
+.video-box{
+  border-radius:12px;overflow:hidden;background:#070e22;
+  border:1.5px solid rgba(246,208,77,.35);aspect-ratio:16/9;
+}
+.video-box video{width:100%;height:100%;object-fit:contain;background:#070e22}
+.len{
+  font-family:var(--ui);font-size:14px;font-weight:600;
+  color:var(--gold);letter-spacing:.03em;
+}
+.paper .len,.paper2 .len{color:var(--gold-deep)}
+.highlights-list{display:grid;gap:14px}
+.hl-item{
+  display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;
+  padding:12px;border-radius:14px;background:rgba(20,43,94,.55);
+  border:1px solid rgba(163,228,239,.18);
+}
+.hl-thumb{
+  padding:0;border:1.5px solid rgba(246,208,77,.42);background:none;
+  border-radius:10px;overflow:hidden;
+}
+.hl-thumb img{width:96px;height:66px;object-fit:cover;transition:transform .25s}
+.hl-thumb:hover img{transform:scale(1.06)}
+.hl-item b{display:block;font-family:var(--ui);color:var(--gold);font-size:15.5px;margin-bottom:2px}
+.hl-item p{font-size:14.5px;color:var(--on-night-soft);line-height:1.6}
+
+/* ==================== SIX EMOTION JARS (#jars) ==================== */
+.keys{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.plaque{
+  position:relative;border:none;background:none;padding:5px;border-radius:18px;
+  transition:transform .2s,box-shadow .2s;
+}
+.plaque:hover{transform:translateY(-3px)}
+.plaque-in{
+  display:grid;justify-items:center;gap:6px;
+  padding:16px 10px 14px;border-radius:14px;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(246,208,77,.16), transparent 62%),
+    linear-gradient(180deg, #16356e 0%, #0d2048 100%);
+  border:2px solid rgba(246,208,77,.68);
+  box-shadow:inset 0 0 0 3px rgba(246,208,77,.14), 0 10px 20px rgba(4,10,28,.38);
+}
+.plaque-halo{
+  width:22px;height:22px;border-radius:50%;
+  background:radial-gradient(circle,#fff 10%,var(--rc) 62%,transparent 100%);
+  box-shadow:0 0 14px var(--rc), 0 0 0 3px rgba(255,255,255,.12);
+}
+.plaque-num{
+  font-family:var(--serif);font-weight:900;font-size:18px;
+  color:var(--gold);line-height:1;
+}
+.plaque-name{
+  font-family:var(--serif);font-weight:900;font-size:17px;
+  color:#fff4ce;white-space:nowrap;
+}
+.plaque-color{font-family:var(--ui);font-size:12.5px;color:var(--on-night-soft)}
+.plaque[aria-selected="true"]{
+  box-shadow:inset 0 0 0 2.5px var(--gold), 0 0 28px rgba(246,208,77,.48);
+  background:rgba(246,208,77,.12);
+}
+.plaque[aria-selected="true"] .plaque-in{
+  background:
+    radial-gradient(circle at 50% 20%, rgba(246,208,77,.24), transparent 68%),
+    linear-gradient(180deg, #1f4b96 0%, #11295c 100%);
+  border-color:var(--gold);
+}
+
+.room{
+  background:rgba(11,23,54,.92);
+  border:1.5px solid rgba(246,208,77,.35);
+  border-top:5px solid var(--rc, var(--gold));
+  border-radius:22px;padding:clamp(20px,3vw,32px);
+  display:grid;gap:26px;
+  box-shadow:var(--shadow-dark);
+}
+.room-main{display:grid;grid-template-columns:340px 1fr;gap:28px;align-items:start}
+.room-art{display:grid;gap:10px}
+.room-art button{
+  padding:0;border:2px solid rgba(246,208,77,.42);border-radius:16px;
+  overflow:hidden;background:#fff;position:relative;
+  box-shadow:0 14px 34px rgba(0,0,0,.44);
+}
+.room-art button img{width:100%;aspect-ratio:16/10.5;object-fit:cover;transition:transform .3s}
+.room-art button:hover img{transform:scale(1.03)}
+.room-art .zoom-hint{font-family:var(--ui);font-size:13.5px;color:var(--aqua-light);text-align:center}
+.room-body{display:grid;gap:12px}
+.room-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.where,.keyuse{
+  display:inline-flex;align-items:center;padding:4px 12px;border-radius:999px;
+  font-family:var(--ui);font-size:13.5px;font-weight:600;
+}
+.where{background:rgba(78,165,199,.16);color:var(--on-night-soft)}
+.keyuse{background:rgba(246,208,77,.18);color:var(--gold)}
+.paper .keyuse{background:rgba(158,73,13,.1);color:var(--gold-deep)}
+.say{
+  margin:4px 0;padding:14px 18px;border-radius:14px;
+  border-left:4px solid var(--rc, var(--gold));
+  background:rgba(35,79,146,.26);
+  font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.65;
+  color:#fff9e8;
+}
+.room-dl{margin:4px 0 0;display:grid;gap:10px}
+.room-dl div{
+  display:grid;grid-template-columns:110px 1fr;gap:12px;
+  padding-top:10px;border-top:1px solid rgba(163,228,239,.14);
+}
+.room-dl dt{font-family:var(--ui);font-weight:600;color:var(--gold);font-size:15px}
+.room-dl dd{margin:0;color:var(--on-night-soft);font-size:15.5px;line-height:1.7}
+
+.act{
+  padding-top:24px;border-top:2px dashed rgba(246,208,77,.4);
+  display:grid;grid-template-columns:1fr 220px;gap:24px;align-items:start;
+}
+.act-head{
+  font-family:var(--ui);font-weight:700;font-size:14.5px;
+  color:var(--aqua-light);letter-spacing:.06em;margin-bottom:8px;
+}
+.act-open{
+  padding:12px 16px;border-radius:14px;margin-bottom:14px;
+  background:rgba(246,208,77,.12);border:1px solid rgba(246,208,77,.32);
+  color:#fff8e6;font-size:15.5px;
+}
+.act-open b{color:var(--gold);font-family:var(--ui)}
+.act-steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.act-steps li{
+  display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;
+  color:var(--on-night);font-size:15.5px;
+}
+.act-steps li span.num{
+  width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--ui);font-weight:700;font-size:14px;
+  color:#fff;background:var(--rc, var(--orange));
+  box-shadow:0 4px 12px rgba(0,0,0,.35);
+}
+.act-meta-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.act-flag{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:5px 12px;border-radius:999px;font-family:var(--ui);font-size:13.5px;font-weight:600;
+}
+.act-flag[data-kind="private"]{background:rgba(184,174,242,.18);color:#dcd4ff;border:1px solid rgba(184,174,242,.42)}
+.act-flag[data-kind="public"]{background:rgba(155,224,166,.18);color:#c2f0c7;border:1px solid rgba(155,224,166,.42)}
+.act-note{margin-top:10px;font-size:14.5px;color:var(--on-night-soft)}
+
+.act-sign{
+  display:grid;gap:10px;padding:16px 14px;border-radius:16px;
+  background:radial-gradient(circle at 50% 30%, rgba(246,208,77,.12), rgba(20,43,94,.55));
+  border:1.5px solid rgba(246,208,77,.32);
+  text-align:center;
+}
+.act-sign-jar{
+  width:74px;height:88px;margin:6px auto;border-radius:14px 14px 20px 20px;
+  background:radial-gradient(circle at 35% 32%, rgba(255,255,255,.68), var(--rc) 56%, rgba(8,18,44,.45));
+  position:relative;
+  box-shadow:0 0 26px var(--rc), 0 0 0 4px rgba(246,208,77,.18);
+}
+.act-sign-jar::before{
+  content:"";position:absolute;top:-11px;left:15px;right:15px;height:12px;
+  border-radius:4px;background:#c9964a;border:2px solid #6b4b22;
+}
+.act-sign-jar::after{
+  content:attr(data-label);position:absolute;inset:auto 6px 14px;
+  padding:3px 0;border-radius:6px;background:rgba(252,248,238,.94);
+  color:var(--ink);font-family:var(--serif);font-weight:900;font-size:13px;
+}
+.act-sign small{color:var(--on-night-soft);font-size:13.5px;line-height:1.55}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;border-radius:16px;border:1.5px solid rgba(246,208,77,.28)}
+table.styled{width:100%;border-collapse:collapse;font-size:15.5px;min-width:580px}
+table.styled th,table.styled td{
+  text-align:left;padding:13px 16px;border-bottom:1px solid rgba(163,228,239,.14);
+  vertical-align:top;
+}
+table.styled th{
+  font-family:var(--ui);font-weight:700;color:var(--gold);
+  background:rgba(8,18,44,.58);
+}
+table.styled tr:last-child td{border-bottom:none}
+.dot-pill{display:inline-flex;align-items:center;gap:8px;font-family:var(--ui);font-weight:700;white-space:nowrap}
+.dot-pill i{width:12px;height:12px;border-radius:50%;background:var(--dc);display:inline-block;box-shadow:0 0 9px var(--dc)}
+
+/* ==================== DETAILS ACCORDION ==================== */
+details{
+  border-radius:12px;padding:12px 16px;
+  background:rgba(20,43,94,.45);border:1px solid rgba(246,208,77,.24);
+}
+.paper details,.paper2 details{
+  background:rgba(19,33,62,.045);border-color:rgba(19,33,62,.15);
+}
+summary{
+  font-family:var(--ui);font-weight:700;cursor:pointer;list-style:none;
+  display:flex;align-items:center;gap:8px;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--orange);font-size:16px;transition:transform .2s}
+details[open] summary::before{transform:rotate(90deg)}
+details > *:not(summary){margin-top:10px;font-size:15.5px;line-height:1.75}
+
+/* ==================== 3 INTERACTIVE TOOLS (#tools) ==================== */
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:var(--card);color:var(--ink);
+  border-radius:var(--radius);padding:22px;
+  border:1px solid rgba(19,33,62,.12);
+  box-shadow:0 12px 28px rgba(19,33,62,.09);
+  display:grid;gap:14px;align-content:start;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 38px rgba(19,33,62,.15)}
+.tool-visual{
+  border-radius:12px;overflow:hidden;position:relative;
+  aspect-ratio:16/10;background:var(--night);
+  border:1.5px solid rgba(227,162,34,.35);
+}
+.tool-visual img{width:100%;height:100%;object-fit:cover;opacity:.94}
+.tool-visual .tv-tag{
+  position:absolute;left:10px;top:10px;
+  padding:4px 10px;border-radius:999px;
+  font-family:var(--ui);font-size:12.5px;font-weight:700;
+  background:rgba(11,23,54,.88);color:var(--gold);
+  border:1px solid rgba(246,208,77,.48);
+}
+.go{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 18px;border:none;border-radius:12px;
+  font-family:var(--ui);font-weight:700;font-size:15.5px;
+  color:#fff;background:linear-gradient(180deg, #f28729 0%, var(--orange) 100%);
+  box-shadow:0 8px 20px rgba(230,115,34,.3);
+  transition:transform .2s,filter .2s;
+}
+.go:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.anchor-back{
+  justify-self:start;font-family:var(--ui);font-weight:700;
+  color:var(--gold-deep);text-decoration:underline;text-underline-offset:4px;
+}
+
+/* ==================== 5 SEL KEYS & MISSIONS ==================== */
+.kp{
+  border:none;background:rgba(246,208,77,.16);color:var(--gold);
+  padding:6px 12px;border-radius:10px;font-family:var(--ui);font-weight:700;
+  border:1px solid rgba(246,208,77,.42);transition:background .2s;white-space:nowrap;
+}
+.kp:hover{background:rgba(246,208,77,.28)}
+.missions-bar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+  padding:16px 20px;border-radius:16px;
+  background:rgba(20,43,94,.55);border:1.5px solid rgba(246,208,77,.3);
+}
+.missions-count{
+  font-family:var(--ui);font-weight:700;font-size:17px;color:var(--gold);
+  display:flex;align-items:center;gap:10px;
+}
+.reset-btn{
+  padding:8px 16px;border-radius:10px;border:none;
+  font-family:var(--ui);font-weight:700;font-size:14.5px;
+  color:#fff;background:var(--orange);
+}
+.reset-btn:hover{filter:brightness(1.08)}
+
+.mkeys{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.mk{
+  background:var(--card);color:var(--ink);
+  border:2px solid transparent;border-radius:18px;
+  padding:18px 14px;text-align:center;
+  display:grid;justify-items:center;gap:10px;align-content:start;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.mk:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(4,10,28,.45)}
+.mk.done{
+  border-color:var(--gold);
+  box-shadow:0 0 28px rgba(246,208,77,.48);
+  background:linear-gradient(180deg, #fffef7 0%, #faedc6 100%);
+}
+.mk-ico{
+  width:62px;height:62px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 30%, var(--cobalt), var(--night));
+  color:var(--gold);border:2px solid var(--gold);
+  box-shadow:0 6px 16px rgba(11,23,54,.28);
+}
+.mk.done .mk-ico{background:var(--gold);color:var(--night)}
+.mk h3{font-size:18px;color:var(--ink)}
+.mk p{font-size:14px;color:var(--ink-soft);line-height:1.5}
+.mk .mk-cta{margin-top:auto;font-family:var(--ui);font-weight:700;font-size:14.5px;color:var(--gold-deep)}
+.mk.done .mk-cta{color:#287a38}
+
+/* ==================== 5 STORY ACTS (#storyflow) ==================== */
+.lessons{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.act-card{
+  background:var(--card);border-radius:16px;padding:16px;
+  border:1px solid rgba(19,33,62,.12);
+  box-shadow:0 10px 24px rgba(19,33,62,.08);
+  display:grid;gap:10px;align-content:start;
+}
+.act-card button.thumb{
+  padding:0;border:1.5px solid rgba(227,162,34,.35);border-radius:10px;
+  overflow:hidden;background:#fff;aspect-ratio:16/10;
+}
+.act-card button.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .25s}
+.act-card button.thumb:hover img{transform:scale(1.05)}
+.act-card em{font-style:normal;font-family:var(--ui);font-weight:700;font-size:13.5px;color:var(--gold-deep)}
+.act-card h3{font-size:18px}
+.act-card p{font-size:14.5px;color:var(--ink-soft);line-height:1.65}
+
+/* ==================== WORKSHEET BAND (#worksheet) ==================== */
+.ws{display:grid;grid-template-columns:320px 1fr;gap:30px;align-items:start}
+.ws-steps{display:grid;gap:14px}
+.ws-step{
+  display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start;
+  padding:14px 16px;border-radius:14px;
+  background:rgba(11,23,54,.55);border:1px solid rgba(246,208,77,.24);
+}
+.ws-num{
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--ui);font-weight:700;background:var(--gold);color:var(--night);
+}
+.ws-step b{display:block;font-family:var(--ui);font-size:16.5px;color:#fff8e6;margin-bottom:3px}
+.ws-step p{font-size:15px;color:var(--on-night-soft)}
+
+.swatch-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.swatch{
+  padding:7px 14px;border-radius:999px;border:1.5px solid rgba(163,228,239,.28);
+  background:rgba(11,23,54,.72);color:#fff;font-family:var(--ui);font-size:14px;font-weight:600;
+  display:inline-flex;align-items:center;gap:7px;transition:transform .18s,border-color .18s;
+}
+.swatch:hover,.swatch[aria-pressed="true"]{transform:translateY(-2px);border-color:var(--gold);background:rgba(246,208,77,.18)}
+.swatch i{width:11px;height:11px;border-radius:50%;background:var(--sc)}
+.swatch-tip{
+  padding:14px 16px;border-radius:14px;
+  background:rgba(246,208,77,.12);border:1px solid rgba(246,208,77,.34);
+  color:#fff9e8;font-size:15px;line-height:1.7;
+}
+
+/* ==================== VOICES / QUOTES (#voices) ==================== */
+.voices{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vq{
+  background:var(--card);border-radius:18px;padding:22px 24px;
+  border-top:5px solid var(--vc, var(--gold));
+  box-shadow:0 12px 28px rgba(19,33,62,.08);
+  display:grid;gap:10px;align-content:start;
+}
+.vq.vwide{grid-column:1 / -1}
+.vq-label{font-family:var(--ui);font-weight:700;font-size:14px;color:var(--gold-deep)}
+.vq blockquote{
+  margin:0;font-family:var(--serif);font-weight:900;font-size:21px;line-height:1.55;
+  color:var(--ink);
+}
+.vq blockquote em{font-style:normal;color:var(--gold-deep)}
+.vq p{font-size:15.5px;color:var(--ink-soft)}
+
+/* ==================== GUIDES / TEACHERS (#guides) ==================== */
+.pathsteps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.pstep{
+  text-decoration:none;background:var(--card);border-radius:16px;padding:16px 14px;
+  border:1px solid rgba(19,33,62,.12);
+  display:grid;gap:8px;align-content:start;
+  transition:transform .2s,border-color .2s;
+}
+.pstep:hover{transform:translateY(-3px);border-color:var(--orange)}
+.pstep .pnum{
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--ui);font-weight:700;color:#fff;background:var(--orange);
+}
+.pstep b{font-family:var(--ui);font-size:15.5px;color:var(--ink)}
+.pstep span{font-size:14px;color:var(--ink-soft);line-height:1.5}
+
+.rules{
+  background:var(--card);border-radius:18px;padding:22px 24px;
+  border-left:5px solid var(--ochre);
+  box-shadow:0 10px 24px rgba(19,33,62,.07);
+  display:grid;gap:12px;
+}
+.rules h3{font-size:20px;color:var(--ink)}
+.rules ul{margin:0;padding-left:20px;display:grid;gap:6px;color:var(--ink-soft)}
+.rules li strong{color:var(--ink)}
+
+.docbtn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:10px 18px;border-radius:12px;text-decoration:none;
+  font-family:var(--ui);font-weight:700;font-size:15px;
+  color:#fff;background:var(--cobalt);
+  box-shadow:0 8px 20px rgba(35,79,146,.26);
+  transition:transform .2s,background .2s;
+}
+.docbtn:hover{transform:translateY(-2px);background:var(--night-2)}
+
+.grades{display:flex;flex-wrap:wrap;gap:10px}
+.gbtn{
+  padding:11px 22px;border-radius:999px;
+  border:2px solid var(--ink);background:transparent;color:var(--ink);
+  font-family:var(--ui);font-weight:700;font-size:15.5px;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.gbtn:hover{background:rgba(19,33,62,.07)}
+.gbtn[aria-selected="true"]{
+  background:var(--orange);border-color:var(--orange);color:#fff;
+  box-shadow:0 8px 20px rgba(230,115,34,.3);
+}
+
+.plan{display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:start}
+.plan-main{display:grid;gap:18px}
+.flow{
+  list-style:none;margin:6px 0 0 10px;padding:0 0 0 26px;
+  border-left:2px dashed var(--orange);
+  display:grid;gap:18px;font-variant-numeric:tabular-nums;
+}
+.flow li{position:relative;display:grid;gap:4px}
+.flow li::before{
+  content:"";position:absolute;left:-35px;top:4px;
+  width:16px;height:16px;background:var(--gold);
+  clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%);
+  filter:drop-shadow(0 0 4px rgba(158,73,13,.5));
+}
+.flow .ftime{font-family:var(--ui);font-weight:700;font-size:14px;color:var(--gold-deep)}
+.flow b{font-family:var(--ui);font-size:17px;color:var(--ink)}
+.flow p{font-size:15.5px;color:var(--ink-soft)}
+
+.plan aside{
+  background:linear-gradient(170deg, var(--night-2) 0%, var(--night) 100%);
+  color:var(--on-night);border-radius:20px;padding:24px;
+  border:1.5px solid rgba(246,208,77,.38);
+  box-shadow:var(--shadow);display:grid;gap:14px;
+}
+.plan aside h3{color:var(--gold);font-size:20px}
+.plan aside ul{margin:0;padding-left:20px;display:grid;gap:10px;color:var(--on-night-soft);font-size:15px}
+
+/* ==================== VOLUNTEERS & LIBRARY INFO (#volunteers, #library) ==================== */
+.dates{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.date-card{
+  background:var(--card);border-radius:18px;padding:22px;
+  border:1px solid rgba(19,33,62,.12);display:grid;gap:8px;align-content:start;
+  box-shadow:0 10px 24px rgba(19,33,62,.07);
+}
+.date-card small{font-family:var(--ui);font-weight:700;color:var(--ink-soft);letter-spacing:.04em}
+.date-card b{font-family:var(--serif);font-weight:900;font-size:23px;color:var(--gold-deep)}
+.date-card p,.date-card li{font-size:15px;color:var(--ink-soft)}
+.date-card ul{margin:4px 0 0;padding-left:18px;display:grid;gap:5px}
+
+/* ==================== FOOTER ==================== */
+footer{
+  background:
+    var(--swirl-svg),
+    radial-gradient(640px 280px at 50% 0%, rgba(78,165,199,.32), transparent 72%),
+    var(--night);
+  color:var(--on-night);text-align:center;
+  padding:clamp(54px,7vw,84px) 20px clamp(74px,8vw,96px);
+  display:grid;justify-items:center;gap:18px;
+}
+.foot-medallion{
+  width:132px;height:132px;border-radius:50%;overflow:hidden;
+  border:3px solid var(--gold);
+  box-shadow:0 0 38px rgba(246,208,77,.45), 0 0 0 6px rgba(78,165,199,.22);
+  background:var(--night);
+}
+.foot-medallion img{width:100%;height:100%;object-fit:cover;transform:scale(1.1)}
+footer strong{
+  font-family:var(--serif);font-weight:900;font-size:clamp(22px,3vw,30px);
+  color:var(--gold);max-width:28ch;line-height:1.45;
+}
+footer p{font-size:14.5px;color:var(--on-night-soft);line-height:1.7}
+footer a{color:var(--aqua-light);text-underline-offset:3px}
+
+/* ==================== FLOATING TOTOP & MOBILE TABBAR ==================== */
+#totop{
+  position:fixed;right:22px;bottom:24px;z-index:70;
+  padding:10px 16px;border-radius:999px;border:none;
+  font-family:var(--ui);font-weight:700;font-size:14px;
+  color:var(--night);background:var(--gold);
+  box-shadow:0 10px 24px rgba(0,0,0,.4);
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s;
+}
+#totop.show{opacity:1;pointer-events:auto;transform:none}
+#tabbar{display:none}
+#more{display:none}
+
+/* ==================== DIALOG MODALS ==================== */
+dialog{
+  border:none;border-radius:22px;padding:0;
+  width:min(94vw,680px);max-height:90vh;
+  background:var(--paper);color:var(--ink);
+  box-shadow:0 28px 80px rgba(0,0,0,.64);
+  overflow:hidden;
+}
+dialog.wide{width:min(94vw,880px)}
+dialog.lightbox{width:min(96vw,1040px);background:var(--night);color:var(--on-night)}
+dialog::backdrop{background:rgba(5,12,30,.82);backdrop-filter:blur(5px)}
+.dlg-head{
+  position:sticky;top:0;z-index:4;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:16px 22px;background:var(--paper-2);
+  border-bottom:1px solid rgba(19,33,62,.14);
+}
+dialog.lightbox .dlg-head{background:#09132c;border-bottom-color:rgba(246,208,77,.26)}
+.dlg-head h3{font-size:20px}
+dialog.lightbox .dlg-head h3{color:var(--gold)}
+.dlg-close{
+  padding:7px 14px;border-radius:10px;border:none;
+  background:var(--night);color:var(--gold);
+  font-family:var(--ui);font-weight:700;font-size:14px;
+}
+dialog.lightbox .dlg-close{background:rgba(246,208,77,.18);border:1px solid var(--gold)}
+.dlg-body{padding:22px;overflow-y:auto;max-height:calc(90vh - 68px);display:grid;gap:18px}
+
+/* Interactive modal widgets */
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.fcard-btn{
+  background:var(--card);border:2px solid rgba(19,33,62,.14);border-radius:14px;
+  padding:14px 12px;text-align:left;display:grid;gap:6px;
+  transition:border-color .2s,transform .2s;
+}
+.fcard-btn:hover,.fcard-btn.active{border-color:var(--orange);transform:translateY(-2px)}
+.fcard-btn small{font-family:var(--ui);font-weight:700;color:var(--gold-deep)}
+.fcard-btn span{font-size:14.5px;line-height:1.5;color:var(--ink)}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  padding:8px 15px;border-radius:999px;border:1.5px solid rgba(19,33,62,.24);
+  background:var(--card);font-family:var(--ui);font-weight:600;font-size:14.5px;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--orange)}
+.chip.sel{background:var(--night);color:var(--gold);border-color:var(--night)}
+
+.fc{perspective:1000px;min-height:200px}
+.fc-in{
+  position:relative;width:100%;min-height:200px;
+  transform-style:preserve-3d;transition:transform .6s cubic-bezier(.25,.8,.25,1);
+}
+.fc.flipped .fc-in{transform:rotateY(180deg)}
+.fc-face{
+  position:absolute;inset:0;backface-visibility:hidden;
+  border-radius:16px;padding:20px;display:grid;gap:10px;align-content:center;
+}
+.fc-front{background:var(--card);border:2px dashed rgba(19,33,62,.22);text-align:center}
+.fc-back{
+  transform:rotateY(180deg);background:var(--night);color:var(--on-night);
+  border:2px solid var(--gold);
+}
+
+.breath-wrap{display:grid;justify-items:center;gap:16px;padding:12px 0;text-align:center}
+.breath{
+  width:160px;height:160px;border-radius:50%;
+  display:grid;place-items:center;
+  font-family:var(--serif);font-weight:900;font-size:20px;color:#fff;
+  background:radial-gradient(circle at 35% 30%, #7be0bc, var(--cerulean) 58%, var(--night-2));
+  box-shadow:0 0 38px rgba(78,165,199,.5);
+  transition:transform 4s ease-in-out, box-shadow 4s ease-in-out;
+}
+.breath.inhale{transform:scale(1.28);transition-duration:4s;box-shadow:0 0 58px rgba(60,148,80,.62)}
+.breath.exhale{transform:scale(.88);transition-duration:6s;box-shadow:0 0 24px rgba(78,165,199,.38)}
+
+.abc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.abcc{
+  background:var(--card);border-radius:14px;padding:16px;
+  border-top:4px solid var(--ac, var(--gold));display:grid;gap:6px;align-content:start;
+}
+.abcc b{font-family:var(--ui);color:var(--gold-deep);font-size:15px}
+.abcc p{font-size:15px;color:var(--ink)}
+
+.gauge-box{
+  display:grid;grid-template-columns:140px 1fr;gap:22px;align-items:center;
+  background:var(--card);padding:20px;border-radius:16px;
+  border:1px solid rgba(19,33,62,.14);
+}
+.jar-meter{
+  width:108px;height:142px;margin:0 auto;border-radius:16px 16px 26px 26px;
+  border:3px solid var(--ink);background:#fff;position:relative;overflow:hidden;
+}
+.jar-meter::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:14px;
+  background:#c29049;border-bottom:2px solid var(--ink);z-index:2;
+}
+.jar-fill{
+  position:absolute;left:0;right:0;bottom:0;height:40%;
+  background:var(--mc, var(--c-joy));transition:height .3s ease,background .3s ease;opacity:.9;
+}
+input[type="range"]{width:100%;accent-color:var(--orange);height:8px}
+
+.sort-card{
+  background:var(--night);color:var(--on-night);border-radius:16px;padding:20px;
+  text-align:center;display:grid;gap:10px;border:1.5px solid var(--gold);
+}
+
+@media print{
+  body{background:#fff!important;color:#000!important;padding:0!important}
+  nav.topnav,#tabbar,#more,#totop,.dlg-close,.go{display:none!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 980px){
+  .story,.trailers,.room-main,.act,.ws,.plan{grid-template-columns:1fr}
+  .keys{grid-template-columns:repeat(3,1fr)}
+  .tools,.dates,.three{grid-template-columns:1fr}
+  .mkeys,.lessons,.pathsteps{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:repeat(2,1fr)}
+  .abc-grid{grid-template-columns:1fr}
+}
+@media (max-width: 760px){
+  body{padding-bottom:66px}
+  nav.topnav{display:none}
+  #totop{display:none}
+  header.hero{display:grid;min-height:auto;align-items:start}
+  .hero-bg{position:relative;height:44vh;min-height:250px}
+  .hero-bg img{object-position:78% center}
+  .hero-bg::after{
+    background:linear-gradient(180deg, transparent 52%, var(--night) 100%);
+  }
+  .hero-wrap{padding-top:18px}
+  .hero-in{max-width:none}
+  .two,.voices{grid-template-columns:1fr}
+  .mkeys,.lessons,.pathsteps{grid-template-columns:1fr}
+  .keys{grid-template-columns:repeat(2,1fr)}
+  .gauge-box{grid-template-columns:1fr}
+  .room-dl div{grid-template-columns:1fr;gap:4px}
+  .roles .row{grid-template-columns:1fr;gap:4px}
+
+  #tabbar{
+    display:grid;grid-template-columns:repeat(5,1fr);
+    position:fixed;left:0;right:0;bottom:0;z-index:90;
+    background:rgba(11,23,54,.97);backdrop-filter:blur(10px);
+    border-top:1px solid rgba(246,208,77,.32);height:62px;
+  }
+  #tabbar a,#tabbar button{
+    border:none;background:none;text-decoration:none;
+    display:grid;place-items:center;font-family:var(--ui);font-size:13px;font-weight:600;
+    color:var(--on-night-soft);padding:6px 4px;
+  }
+  #tabbar a[aria-current="true"],#tabbar button[aria-expanded="true"]{color:var(--gold)}
+
+  #more{
+    position:fixed;left:12px;right:12px;bottom:70px;z-index:89;
+    background:var(--night);border:1.5px solid rgba(246,208,77,.48);
+    border-radius:18px;padding:14px;box-shadow:0 16px 44px rgba(0,0,0,.64);
+  }
+  #more.open{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  #more a{
+    text-decoration:none;text-align:center;padding:10px 6px;border-radius:10px;
+    background:rgba(78,165,199,.12);color:var(--on-night);
+    font-family:var(--ui);font-size:13.5px;font-weight:600;
+  }
+  #more a:hover{background:rgba(246,208,77,.2);color:var(--gold)}
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== STICKY DESKTOP NAV ==================== -->
+<nav class="topnav" aria-label="主導覽">
+  <div class="nav-in">
+    <a class="brand" href="#top"><span class="brand-star" aria-hidden="true"></span>顏色妖怪｜宣信圖書館</a>
+    <ul class="nav-links">
+      <li><a href="#story">繪本故事</a></li>
+      <li><a href="#trailer">立體書影片</a></li>
+      <li><a href="#jars">六個情緒罐</a></li>
+      <li><a href="#tools">互動工作坊</a></li>
+      <li><a href="#keys">五把鑰匙</a></li>
+      <li><a href="#storyflow">故事五幕</a></li>
+      <li><a href="#worksheet">學習單</a></li>
+      <li><a href="#guides">給導師</a></li>
+      <li><a href="#volunteers">給志工</a></li>
+      <li><a href="#library">宣信圖書館</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ==================== HERO (VAN GOGH STARRY NIGHT COVER) ==================== -->
+<header id="top" class="hero">
+  <div class="hero-bg">
+    <img src="assets/vangogh-hero.jpg" alt="梵谷星空色調《顏色妖怪》六個發光情緒罐主視覺插畫">
+  </div>
+  <div class="stars" aria-hidden="true">
+    <i class="st"></i><i class="st"></i><i class="st"></i><i class="st"></i>
+  </div>
+
+  <div class="hero-wrap">
+    <div class="hero-in">
+      <div class="sign">嘉義市宣信國小圖書館（百齡圖書館・社區共讀站）｜主題書展與 SEL 情緒繪本</div>
+      <h1>
+        顏色妖怪
+        <span class="sub">走進星夜書海，把五顏六色的情緒裝進專屬罐子</span>
+      </h1>
+      <p class="core">
+        每一種顏色，都是心裡正在發光的感受。我們不急著把亂糟糟的情緒藏起來，而是陪宣信的孩子像故事裡的小女孩一樣，一個一個認出來、溫柔安放。
+      </p>
+      <button id="bell" class="bell" type="button">
+        <span>🔔</span><span>打開情緒罐子，認識六種心情</span>
+      </button>
+      <div class="doors">
+        <a href="#guides">我是導師／家長，看帶班教案</a>
+        <a href="#missions">開始五把鑰匙小任務</a>
+      </div>
+      <div class="hero-jars-bar" aria-label="快速前往六個情緒罐">
+        <a class="hjar-pill" href="#jars" data-jump-jar="joy"><i style="--jc:var(--c-joy)"></i>黃・快樂</a>
+        <a class="hjar-pill" href="#jars" data-jump-jar="sad"><i style="--jc:var(--c-sad)"></i>藍・憂傷</a>
+        <a class="hjar-pill" href="#jars" data-jump-jar="anger"><i style="--jc:var(--c-anger)"></i>紅・生氣</a>
+        <a class="hjar-pill" href="#jars" data-jump-jar="fear"><i style="--jc:var(--c-fear)"></i>黑・害怕</a>
+        <a class="hjar-pill" href="#jars" data-jump-jar="calm"><i style="--jc:var(--c-calm)"></i>綠・平靜</a>
+        <a class="hjar-pill" href="#jars" data-jump-jar="love"><i style="--jc:var(--c-love)"></i>粉・愛心</a>
+      </div>
+      <div class="facts">
+        <div><b>展讀空間</b><span>嘉義市宣信國小 百齡圖書館 ＆ 社區共讀站</span></div>
+        <div><b>繪本原著</b><span>Anna Llenas《顏色妖怪》立體點讀有聲書（華碩文化）</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== #story: STORY & SYUAN-SIN LIBRARY REAL PHOTOS ==================== -->
+<section id="story" class="band paper">
+  <div class="wrap">
+    <div>
+      <div class="floor">大廳｜繪本故事與宣信共讀空間</div>
+      <h2>把糾結的情緒線團，一罐一罐理清楚</h2>
+    </div>
+
+    <div class="story">
+      <div>
+        <p class="lead">
+          這天早上，顏色妖怪醒來覺得心裡亂糟糟的——黃、藍、紅、黑、綠全纏在身上，說不清自己到底怎麼了。小女孩沒有責備他，而是溫柔地拿出幾個透明空罐子，陪他把混在一起的心情分開整理、好好命名。
+        </p>
+        <dl class="roles">
+          <div class="row">
+            <dt>顏色妖怪</dt>
+            <dd>心情混成一團的主角，用最直覺的色彩與表情，替還不太會形容感受的孩子說出心裡話。</dd>
+          </div>
+          <div class="row">
+            <dt>小女孩</dt>
+            <dd>溫柔的陪伴者。不催促、不評斷，只是輕聲說：「如果你需要，我可以幫助你。」</dd>
+          </div>
+          <div class="row">
+            <dt>情緒罐子</dt>
+            <dd>當情緒沒有全都糾結在一起時，就比較容易被看見、被理解，也能找到適合的照顧方式。</dd>
+          </div>
+          <div class="row">
+            <dt>重要界線</dt>
+            <dd>沒有哪種顏色是「壞情緒」。每一種顏色都帶著訊息，我們不是要消滅它，而是學著安放它。</dd>
+          </div>
+        </dl>
+      </div>
+
+      <figure class="photo-card">
+        <button class="imgbtn" type="button" data-zoom="assets/vangogh-poster.jpg" data-cap="梵谷《星空》油畫風主題海報：在星夜窗前的溫暖圖書館裡，小女孩正陪著渾身五顏六色的顏色妖怪，把心裡糾結的彩線放進六個透明罐子裡。">
+          <img src="assets/vangogh-poster.jpg" alt="梵谷星空風《顏色妖怪》主題書展海報">
+        </button>
+        <figcaption>梵谷《星空》色調繪本主題海報：在星夜圖書館窗前，小女孩陪顏色妖怪把混亂彩線收進六個玻璃罐。</figcaption>
+      </figure>
+    </div>
+
+    <!-- Real Syuan-Sin Elementary School Community Reading Station Photos -->
+    <div class="library-banner">
+      <div class="library-banner-head">
+        <div>
+          <div class="floor" style="margin-bottom:2px">實景空間｜嘉義市宣信國小 社區共讀站</div>
+          <h3>像咖啡廳一樣溫馨的繪本共讀基地</h3>
+        </div>
+        <a class="lib-link" href="https://www.sses.cy.edu.tw/" target="_blank" rel="noopener noreferrer">前往宣信國小官網 ↗</a>
+      </div>
+      <p style="color:var(--ink-soft);font-size:15.5px">
+        宣信國小於 109 年 12 月啟用「社區共讀站」，由校友藝術家 <strong>SMART（莊信棠）老師</strong> 操刀設計，將原本擁擠的書庫轉化為寬敞明亮、繪本封面一字排開的溫馨閱讀空間，陪伴師生與社區居民自在共讀。
+      </p>
+      <div class="two">
+        <figure class="photo-card crop169">
+          <button class="imgbtn" type="button" data-zoom="https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9149/598502/4a8c0526-8e19-4255-95b2-002d21bf4f69.jpg" data-cap="嘉義市宣信國小社區共讀站實景：深木質繪本展示書牆與棋盤格地磚，精選繪本以封面朝外陳列，讓孩子一眼遇見喜歡的故事。（圖片來源：嘉義市政府官方新聞稿）">
+            <img src="https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9149/598502/4a8c0526-8e19-4255-95b2-002d21bf4f69.jpg" alt="嘉義市宣信國小社區共讀站繪本書牆實景" referrerpolicy="no-referrer">
+          </button>
+          <figcaption>宣信國小社區共讀站繪本書牆：封面展示架讓《顏色妖怪》等精選繪本更好找、更好拿。</figcaption>
+        </figure>
+        <figure class="photo-card crop169">
+          <button class="imgbtn" type="button" data-zoom="https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9149/598502/b8ddd24d-441a-4657-a7ff-4283731e0fdd.jpg" data-cap="嘉義市宣信國小社區共讀站數位共讀檯：結合繪本插畫掛畫、綠植與平板查詢區，打造如繪本咖啡館般放鬆的閱讀氛圍。（圖片來源：嘉義市政府官方新聞稿）">
+            <img src="https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9149/598502/b8ddd24d-441a-4657-a7ff-4283731e0fdd.jpg" alt="嘉義市宣信國小社區共讀站數位閱讀檯實景" referrerpolicy="no-referrer">
+          </button>
+          <figcaption>宣信國小社區共讀站數位互動檯：溫潤木櫃與平板設備，非常適合搭配本頁線上情緒教具操作。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #trailer: VIDEO THEATER ==================== -->
+<section id="trailer" class="band nightband">
+  <div class="wrap">
+    <div>
+      <div class="floor">放映廳｜《顏色妖怪》立體書實拍導覽</div>
+      <h2>翻開立體機關，看六種情緒躍出紙面</h2>
+      <p class="lead">
+        《顏色妖怪》立體點讀版最迷人的地方，在於每一種情緒都以獨特的紙藝結構呈現——混亂螺旋、陽光拱橋、雨滴絲線、火紅怒焰到搖曳吊床。先看一段實拍導覽，感受故事在手中展開的張力。
+      </p>
+    </div>
+
+    <div class="trailers">
+      <article class="trailer-card">
+        <div class="video-box">
+          <video controls preload="metadata" poster="assets/book-cover.jpg">
+            <source src="顏色妖怪.mp4" type="video/mp4">
+            您的瀏覽器不支援影片播放，請直接開啟資料夾中的「顏色妖怪.mp4」。
+          </video>
+        </div>
+        <h3>《顏色妖怪》立體書完整翻頁導讀</h3>
+        <div class="len">片長 01:35｜華碩文化立體點讀版實拍</div>
+        <p style="color:var(--on-night-soft);font-size:15.5px">
+          一頁一頁帶孩子走過混亂線團、空罐子、五大情緒立體場景，以及最後讓人會心一笑的粉紅愛心驚喜。導師帶班到百齡圖書館或共讀站前，可先在教室播放作為預告片。
+        </p>
+      </article>
+
+      <article class="trailer-card">
+        <h3>立體書三大紙藝亮點</h3>
+        <div class="len">點擊縮圖可放大欣賞真實跨頁細節</div>
+        <div class="highlights-list">
+          <div class="hl-item">
+            <button class="hl-thumb" type="button" data-zoom="assets/spread-tangled.jpg" data-cap="「我的朋友是個顏色妖怪。不知道為什麼，他今天看起來心情亂糟糟的。」立體彩線從身上延伸，具象化說不清的混亂感受。">
+              <img src="assets/spread-tangled.jpg" alt="混亂彩線跨頁">
+            </button>
+            <div>
+              <b>① 糾纏延伸的混亂彩線</b>
+              <p>五色線條從妖怪身上立體彈出，孩子一眼就懂「心情打結」是什麼模樣。</p>
+            </div>
+          </div>
+          <div class="hl-item">
+            <button class="hl-thumb" type="button" data-zoom="assets/spread-empty-jars.jpg" data-cap="「我們一起把你的心情分開整理一下，並且放在不同的罐子裡！如果你需要，我可以幫助你。」">
+              <img src="assets/spread-empty-jars.jpg" alt="小女孩與立體空罐子頁">
+            </button>
+            <div>
+              <b>② 小女孩遞出的透明空罐</b>
+              <p>瓦楞紙框搭出立體架子與空瓶，邀請孩子一起動手幫情緒找位置。</p>
+            </div>
+          </div>
+          <div class="hl-item">
+            <button class="hl-thumb" type="button" data-zoom="assets/spread-sorted-jars.jpg" data-cap="五個貼好標籤的立體情緒罐，拉動瓶口箭頭就能看到每隻妖怪歸位後的安心表情。">
+              <img src="assets/spread-sorted-jars.jpg" alt="五個分類罐子跨頁">
+            </button>
+            <div>
+              <b>③ 可抽拉的五個情緒分類罐</b>
+              <p>標著「憂傷、生氣、害怕、平靜、快樂」的機關拉頁，把抽象整理變具體。</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #jars: SIX EMOTION JARS ==================== -->
+<section id="jars" class="band lobbyband">
+  <div class="wrap">
+    <div>
+      <div class="floor">二樓｜六個情緒罐子：認識六種情緒</div>
+      <h2>點選星夜罐牌，拜訪每隻顏色妖怪</h2>
+      <p class="lead">
+        書中先整理了快樂、憂傷、生氣、害怕、平靜五個罐子，最後還藏著一個溫暖的粉紅驚喜。點選下方任一罐牌，查看真實立體書跨頁、原書金句與 1 至 2 分鐘共讀小互動。
+      </p>
+      <p style="font-size:15px;color:var(--on-night-soft);margin-top:8px">
+        <strong style="color:var(--gold)">導師帶班小建議：</strong>六個罐子都可以帶孩子看一看，再挑<strong>班上最近最有感的一兩罐</strong>深入聊就好，不必一次問完所有題目。
+      </p>
+    </div>
+
+    <div class="keys" role="tablist" aria-label="六個情緒罐選擇">
+      <button class="plaque" role="tab" aria-selected="true" data-jar="joy" style="--rc:var(--c-joy)">
+        <span class="plaque-in">
+          <span class="plaque-halo" aria-hidden="true"></span>
+          <span class="plaque-num">01</span>
+          <span class="plaque-name">快樂罐</span>
+          <span class="plaque-color">黃色・陽光</span>
+        </span>
+      </button>
+      <button class="plaque" role="tab" aria-selected="false" data-jar="sad" style="--rc:var(--c-sad)">
+        <span class="plaque-in">
+          <span class="plaque-halo" aria-hidden="true"></span>
+          <span class="plaque-num">02</span>
+          <span class="plaque-name">憂傷罐</span>
+          <span class="plaque-color">藍色・雨天</span>
+        </span>
+      </button>
+      <button class="plaque" role="tab" aria-selected="false" data-jar="anger" style="--rc:var(--c-anger)">
+        <span class="plaque-in">
+          <span class="plaque-halo" aria-hidden="true"></span>
+          <span class="plaque-num">03</span>
+          <span class="plaque-name">生氣罐</span>
+          <span class="plaque-color">紅色・火焰</span>
+        </span>
+      </button>
+      <button class="plaque" role="tab" aria-selected="false" data-jar="fear" style="--rc:var(--c-fear)">
+        <span class="plaque-in">
+          <span class="plaque-halo" aria-hidden="true"></span>
+          <span class="plaque-num">04</span>
+          <span class="plaque-name">害怕罐</span>
+          <span class="plaque-color">黑色・陰影</span>
+        </span>
+      </button>
+      <button class="plaque" role="tab" aria-selected="false" data-jar="calm" style="--rc:var(--c-calm)">
+        <span class="plaque-in">
+          <span class="plaque-halo" aria-hidden="true"></span>
+          <span class="plaque-num">05</span>
+          <span class="plaque-name">平靜罐</span>
+          <span class="plaque-color">綠色・微風</span>
+        </span>
+      </button>
+      <button class="plaque" role="tab" aria-selected="false" data-jar="love" style="--rc:var(--c-love)">
+        <span class="plaque-in">
+          <span class="plaque-halo" aria-hidden="true"></span>
+          <span class="plaque-num">06</span>
+          <span class="plaque-name">愛心罐</span>
+          <span class="plaque-color">粉紅・驚喜</span>
+        </span>
+      </button>
+    </div>
+
+    <div id="jar-panel" class="room" role="tabpanel" aria-live="polite"></div>
+
+    <div>
+      <h3 style="margin-bottom:14px;color:var(--gold)">六個情緒罐子互動一覽</h3>
+      <div class="tbl-wrap">
+        <table class="styled">
+          <thead>
+            <tr>
+              <th>情緒罐</th>
+              <th>書頁比喻</th>
+              <th>當這隻妖怪來拜訪時</th>
+              <th>共讀時可以一起做</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="dot-pill" style="--dc:var(--c-joy)"><i></i>01 快樂（黃）</span></td>
+              <td>太陽與閃耀星星</td>
+              <td>會笑、會玩耍、想跳一跳，想把感覺分享出去</td>
+              <td>說一件今天發光的小事，傳遞給身邊的人</td>
+            </tr>
+            <tr>
+              <td><span class="dot-pill" style="--dc:var(--c-sad)"><i></i>02 憂傷（藍）</span></td>
+              <td>綿綿細雨的雨天</td>
+              <td>既溫柔又不愉快，會想哭，想一個人靜靜待著</td>
+              <td>準備衛生紙與安靜角落，不催促「不要哭」</td>
+            </tr>
+            <tr>
+              <td><span class="dot-pill" style="--dc:var(--c-anger)"><i></i>03 生氣（紅）</span></td>
+              <td>燃燒的火紅火焰</td>
+              <td>想跺跺腳、大吼大叫，大聲喊「這是不公平的！」</td>
+              <td>先讓身體安全降溫，再用話說出哪裡覺得不公平</td>
+            </tr>
+            <tr>
+              <td><span class="dot-pill" style="--dc:var(--c-fear)"><i></i>04 害怕（黑）</span></td>
+              <td>躲在黑色的陰影裡</td>
+              <td>覺得自己很渺小、無助，要變得勇敢很困難</td>
+              <td>點亮小手電筒或牽緊手，把害怕說出來就變小一半</td>
+            </tr>
+            <tr>
+              <td><span class="dot-pill" style="--dc:var(--c-calm)"><i></i>05 平靜（綠）</span></td>
+              <td>隨風飄來的綠葉子</td>
+              <td>呼吸很緩和、很平順，感到無比舒坦愉悅</td>
+              <td>模仿綠妖怪躺吊床，跟著做三次慢呼吸</td>
+            </tr>
+            <tr>
+              <td><span class="dot-pill" style="--dc:var(--c-love)"><i></i>06 愛心（粉）</span></td>
+              <td>綻放的粉紅花與愛心</td>
+              <td>臉紅心跳、暖洋洋，想擁抱或靠近喜歡的人事物</td>
+              <td>送出一個擁抱或一句謝謝，把被遺忘的溫柔補上</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #tools: 3 INTERACTIVE TOOLS ==================== -->
+<section id="tools" class="band paper">
+  <div class="wrap">
+    <div>
+      <div class="floor">三樓｜情緒整理工作坊：三項互動教具</div>
+      <h2>把繪本變成可以動手玩的練習</h2>
+      <p class="lead">
+        無論是在宣信社區共讀站的平板檯、教室大螢幕，或家中客廳，都能透過這三個線上小工具，陪孩子練習辨認情緒、量一量強度，並幫打結的念頭換個顏色。
+      </p>
+    </div>
+
+    <div class="tools">
+      <article class="card">
+        <div class="tool-visual">
+          <img src="assets/spread-messy.jpg" alt="情緒翻翻卡示意">
+          <span class="tv-tag">互動教具 01</span>
+        </div>
+        <h3>混亂解線機｜情緒翻翻卡</h3>
+        <span class="keyuse">對應能力：情緒辨識與同理</span>
+        <div class="len">8 個生活情境｜3D 翻卡線索</div>
+        <p style="color:var(--ink-soft);font-size:15.5px">
+          從校園與家庭小事件出發，先猜猜哪隻顏色妖怪跑來了，再翻開卡片看看身體線索與溫柔回應。
+        </p>
+        <button class="go" type="button" data-tool="flip">啟動線上情緒翻翻卡</button>
+        <details>
+          <summary>帶領提醒與提問</summary>
+          <p>同一件事在不同孩子心裡可能是不同顏色，引導孩子說說「為什麼你覺得是這個顏色？」比標準答案更珍貴。</p>
+        </details>
+      </article>
+
+      <article class="card">
+        <div class="tool-visual">
+          <img src="assets/spread-sorted-jars.jpg" alt="顏色濃度計示意">
+          <span class="tv-tag">互動教具 02</span>
+        </div>
+        <h3>顏色濃度計｜0–5 情緒罐</h3>
+        <span class="keyuse">對應能力：覺察情緒強度</span>
+        <div class="len">6 種顏色 × 6 段水位變化</div>
+        <p style="color:var(--ink-soft);font-size:15.5px">
+          同樣是生氣或害怕，有時只是微微起霧（1 分），有時快滿出罐口（5 分）。拖拉水位條，感受身體的訊號變化。
+        </p>
+        <button class="go" type="button" data-tool="gauge">開啟顏色濃度感測器</button>
+        <details>
+          <summary>帶領提醒與提問</summary>
+          <p>問孩子：「當你的紅色來到 3 分時，身體哪裡最先熱起來？我們可以在滿到 5 分前做什麼？」建立提前降溫意識。</p>
+        </details>
+      </article>
+
+      <article class="card">
+        <div class="tool-visual">
+          <img src="assets/vangogh-poster.jpg" alt="ABC 換色轉盤示意">
+          <span class="tv-tag">互動教具 03</span>
+        </div>
+        <h3>ABC 換色轉盤｜轉個念頭</h3>
+        <span class="keyuse">對應能力：認知轉念與選擇</span>
+        <div class="len">8 個卡關情境｜A → B → C 步驟</div>
+        <p style="color:var(--ink-soft);font-size:15.5px">
+          事情（A）沒辦法立刻改變，但我們可以幫腦中打結的想法（B）換個星夜視角，看看心情與行動（C）如何變得更安穩。
+        </p>
+        <button class="go" type="button" data-tool="abc">轉一轉 ABC 換色轉盤</button>
+        <details>
+          <summary>帶領提醒與提問</summary>
+          <p>先接住情緒，再談轉念！等孩子覺得被聽懂了，再一起轉轉盤找「第二種可能的想法」。</p>
+        </details>
+      </article>
+    </div>
+
+    <a class="anchor-back" href="#guides">回到導師備課與分齡教案步驟 ›</a>
+  </div>
+</section>
+
+<!-- ==================== #keys & #missions: 5 SEL KEYS ==================== -->
+<section id="keys" class="band nightband">
+  <div class="wrap">
+    <div>
+      <div class="floor">舞台大廳｜五把心力量鑰匙：SEL 能力與繪本小任務</div>
+      <h2>五把鑰匙，對應 SEL 五項核心能力</h2>
+      <p class="lead">
+        SEL 是「社會情緒學習」，幫助宣信的孩子認識自己、照顧情緒、理解別人，並做出負責任的選擇。點選表格中的鑰匙名稱可看繪本連結；往下滑即可直接挑戰五把鑰匙小任務。
+      </p>
+    </div>
+
+    <div class="tbl-wrap">
+      <table class="styled">
+        <thead>
+          <tr>
+            <th>鑰匙</th>
+            <th>SEL 學習能力</th>
+            <th>在《顏色妖怪》裡可以怎麼練習</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><button class="kp" type="button" data-key="aware">🔑 覺察之鑰</button></td>
+            <td>自我覺察（Self-Awareness）</td>
+            <td>分辨「今天心裡是混色還是單色」，替當下的感受找到準確的顏色與名字。</td>
+          </tr>
+          <tr>
+            <td><button class="kp" type="button" data-key="manage">🔑 管理之鑰</button></td>
+            <td>自我管理（Self-Management）</td>
+            <td>當紅色火焰燃燒或黑色陰影籠罩時，練習綠妖怪的慢呼吸與安全停頓。</td>
+          </tr>
+          <tr>
+            <td><button class="kp" type="button" data-key="empathy">🔑 同理之鑰</button></td>
+            <td>社會覺察（Social Awareness）</td>
+            <td>像小女孩一樣看見別人身上的「亂線團」，從表情與姿勢猜猜對方需要什麼。</td>
+          </tr>
+          <tr>
+            <td><button class="kp" type="button" data-key="relate">🔑 關係之鑰</button></td>
+            <td>人際技巧（Relationship Skills）</td>
+            <td>練習把心裡的話溫柔說出口，分享黃色的快樂，也在需要時向信任的人求助。</td>
+          </tr>
+          <tr>
+            <td><button class="kp" type="button" data-key="choice">🔑 選擇之鑰</button></td>
+            <td>負責任的決定（Responsible Decision-Making）</td>
+            <td>把情緒分裝好後，選擇不傷害自己也不傷害別人的表達與行動方式。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="missions" style="display:grid;gap:18px;margin-top:10px">
+      <div>
+        <div class="floor" style="margin-bottom:4px">星夜闖關｜點亮五把心力量鑰匙</div>
+        <h3>五把鑰匙小任務</h3>
+      </div>
+
+      <div class="missions-bar">
+        <div class="missions-count">
+          <span>✨</span>
+          <span id="mission-progress">已點亮 0 / 5 把鑰匙</span>
+        </div>
+        <button id="mission-reset" class="reset-btn" type="button">重新開始</button>
+      </div>
+
+      <div class="mkeys">
+        <button class="mk" type="button" data-mission="aware">
+          <span class="mk-ico" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+          </span>
+          <h3>覺察之鑰</h3>
+          <p>照照心情鏡，找出今天住進心裡的顏色</p>
+          <span class="mk-cta">開始任務 →</span>
+        </button>
+
+        <button class="mk" type="button" data-mission="manage">
+          <span class="mk-ico" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22c4.5-3 8-7 8-12a8 8 0 1 0-16 0c0 5 3.5 9 8 12Z"/><path d="M12 7v7M9 11l3-3 3 3"/></svg>
+          </span>
+          <h3>管理之鑰</h3>
+          <p>跟著綠妖怪做三次慢呼吸，讓心飄回吊床</p>
+          <span class="mk-cta">開始任務 →</span>
+        </button>
+
+        <button class="mk" type="button" data-mission="empathy">
+          <span class="mk-ico" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </span>
+          <h3>同理之鑰</h3>
+          <p>你的顏色我看見，猜猜朋友的妖怪怎麼了</p>
+          <span class="mk-cta">開始任務 →</span>
+        </button>
+
+        <button class="mk" type="button" data-mission="relate">
+          <span class="mk-ico" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z"/><path d="M8 10h8M8 14h5"/></svg>
+          </span>
+          <h3>關係之鑰</h3>
+          <p>組裝溫柔「我訊息」，把心情好好說出來</p>
+          <span class="mk-cta">開始任務 →</span>
+        </button>
+
+        <button class="mk" type="button" data-mission="choice">
+          <span class="mk-ico" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="6" y="7" width="12" height="14" rx="3"/><path d="M8 7V4h8v3M9 12h6M9 16h4"/></svg>
+          </span>
+          <h3>選擇之鑰</h3>
+          <p>把混亂情緒放回正確的罐子，選個好做法</p>
+          <span class="mk-cta">開始任務 →</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #storyflow: 5 STORY ACTS ==================== -->
+<section id="storyflow" class="band paper2">
+  <div class="wrap">
+    <div>
+      <div class="floor">故事脈絡｜立體書的五幕情感旅程</div>
+      <h2>從混亂到粉紅，五個轉折讀懂全書節奏</h2>
+      <p class="lead">
+        作者 Anna Llenas 以五幕清晰的節奏鋪陳故事，讓孩子在翻頁之間自然體驗「混亂 → 分類 → 認識 → 歸位 → 愛」的整理過程。點擊任一跨頁即可放大檢視。
+      </p>
+    </div>
+
+    <div class="lessons">
+      <article class="act-card">
+        <button class="thumb" type="button" data-zoom="assets/spread-tangled.jpg" data-cap="第一幕：醒來渾身五顏六色的妖怪，彩線與色塊全都纏繞在一起。">
+          <img src="assets/spread-tangled.jpg" alt="第一幕 混亂纏繞">
+        </button>
+        <em>第一幕</em>
+        <h3>渾身打結的早晨</h3>
+        <p>妖怪醒來覺得怪怪的，紅黃藍綠黑全混在一起，連自己也說不清為什麼糟透了。</p>
+      </article>
+
+      <article class="act-card">
+        <button class="thumb" type="button" data-zoom="assets/spread-empty-jars.jpg" data-cap="第二幕：小女孩拿出透明空罐子，提議把心情分開整理。">
+          <img src="assets/spread-empty-jars.jpg" alt="第二幕 拿出空罐子">
+        </button>
+        <em>第二幕</em>
+        <h3>拿出透明空罐子</h3>
+        <p>小女孩沒有批評妖怪很亂，而是溫柔伸出手，提議把情緒一罐一罐分開擺放。</p>
+      </article>
+
+      <article class="act-card">
+        <button class="thumb" type="button" data-zoom="assets/spread-joy.jpg" data-cap="第三幕：逐一認識黃色快樂、藍色憂傷、紅色生氣、黑色害怕與綠色平靜五種情緒。">
+          <img src="assets/spread-joy.jpg" alt="第三幕 拜訪五種情緒風景">
+        </button>
+        <em>第三幕</em>
+        <h3>拜訪五種情緒風景</h3>
+        <p>陽光、雨天、火焰、黑影與綠葉吊床——每一頁都用身體感受幫情緒畫出形狀。</p>
+      </article>
+
+      <article class="act-card">
+        <button class="thumb" type="button" data-zoom="assets/spread-sorted-jars.jpg" data-cap="第四幕：五種心情回到各自的位置，沒有混在一起時，就比較容易被理解。">
+          <img src="assets/spread-sorted-jars.jpg" alt="第四幕 每種心情都歸位">
+        </button>
+        <em>第四幕</em>
+        <h3>每種心情都歸位</h3>
+        <p>五隻妖怪安靜地待在專屬罐子旁，當情緒不再混成一團，理解與照顧就變得簡單。</p>
+      </article>
+
+      <article class="act-card">
+        <button class="thumb" type="button" data-zoom="assets/spread-love.jpg" data-cap="第五幕：滿天粉紅花瓣與愛心湧出——原來還藏著「愛」這份最溫暖的驚喜。">
+          <img src="assets/spread-love.jpg" alt="第五幕 遇見粉紅色的驚喜">
+        </button>
+        <em>第五幕</em>
+        <h3>遇見粉紅色的驚喜</h3>
+        <p>就在以為結束時，妖怪突然變成柔和粉紅色！作者把「愛」留給讀者自己猜想與擁抱。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #worksheet: EXTENSION WORKSHEET ==================== -->
+<section id="worksheet" class="band lobbyband">
+  <div class="wrap">
+    <div>
+      <div class="floor">學習單｜我的星夜情緒小罐子</div>
+      <h2>動手畫出今天裝在心裡的顏色</h2>
+    </div>
+
+    <div class="ws">
+      <figure class="photo-card">
+        <button class="imgbtn" type="button" data-zoom="assets/spread-sorted-jars.jpg" data-cap="原書五個分類好的情緒罐子，搭配宣信圖書館書展活動，可延伸成繪本塗色學習單或彩鹽小罐手作。">
+          <img src="assets/spread-sorted-jars.jpg" alt="五個情緒罐子實拍">
+        </button>
+        <figcaption>書中五個分類好的情緒罐子。共讀後可於百齡圖書館或共讀站延伸為紙本塗色學習單與情緒小卡。</figcaption>
+      </figure>
+
+      <div style="display:grid;gap:18px">
+        <div class="ws-steps">
+          <div class="ws-step">
+            <span class="ws-num">①</span>
+            <div>
+              <b>幫今天的自己塗上顏色</b>
+              <p>在空白罐子裡用色鉛筆或蠟筆上色——可以是單一顏色，也可以像梵谷星空一樣畫出多種交織的混色！</p>
+            </div>
+          </div>
+          <div class="ws-step">
+            <span class="ws-num">②</span>
+            <div>
+              <b>標記情緒住在身體哪裡</b>
+              <p>圈一圈：這隻妖怪來時，是胸口暖暖的、肚子緊緊的、臉熱熱的，還是眼眶濕濕的？</p>
+            </div>
+          </div>
+          <div class="ws-step">
+            <span class="ws-num">③</span>
+            <div>
+              <b>寫下或畫出「照顧他的小方法」</b>
+              <p>幫這隻妖怪找一個好夥伴：例如深呼吸三次、找人抱抱、來共讀站看一本繪本，或把快樂分享出去。</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-family:var(--ui);font-size:14.5px;color:var(--gold);margin-bottom:8px">點選六種罐色，看對應的學習單引導句：</p>
+          <div class="swatch-strip" id="swatch-strip">
+            <button class="swatch" type="button" aria-pressed="true" data-sw="joy"><i style="--sc:var(--c-joy)"></i>黃色・快樂</button>
+            <button class="swatch" type="button" data-sw="sad"><i style="--sc:var(--c-sad)"></i>藍色・憂傷</button>
+            <button class="swatch" type="button" data-sw="anger"><i style="--sc:var(--c-anger)"></i>紅色・生氣</button>
+            <button class="swatch" type="button" data-sw="fear"><i style="--sc:var(--c-fear)"></i>黑色・害怕</button>
+            <button class="swatch" type="button" data-sw="calm"><i style="--sc:var(--c-calm)"></i>綠色・平靜</button>
+            <button class="swatch" type="button" data-sw="love"><i style="--sc:var(--c-love)"></i>粉紅・愛心</button>
+          </div>
+        </div>
+
+        <div id="swatch-tip" class="swatch-tip"></div>
+
+        <div>
+          <button class="bell" type="button" id="open-ws-card" style="padding:12px 22px;font-size:15.5px">
+            <span>📄</span><span>預覽「我的情緒小罐子」學習單範本</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #voices: QUOTES ==================== -->
+<section id="voices" class="band paper2">
+  <div class="wrap">
+    <div>
+      <div class="floor">共讀筆記｜書頁裡的溫柔金句</div>
+      <h2>當情緒有了顏色，孩子就有了說出口的語言</h2>
+      <p class="lead">
+        合上書本之後，繪本裡的顏色往往會變成班上與家裡最溫柔的暗號：「老師，我現在有一點藍色」、「媽媽，我覺得紅色快跑出來了！」
+      </p>
+    </div>
+
+    <div class="voices">
+      <article class="vq vwide" style="--vc:var(--ochre)">
+        <div class="vq-label">繪本核心金句｜情緒歸位篇</div>
+        <blockquote>「現在每一種心情都回到他們的位置了～當他們<em>沒有混在一起時，就比較容易被理解</em>。」</blockquote>
+        <p>這句話點出了全書最溫柔的心理學核心——我們感到無助，往往不是因為某個單一情緒太可怕，而是好幾種感受同時湧上來。光是「替它命名、放回位置」，心就已經先鬆了一口氣。</p>
+      </article>
+
+      <article class="vq" style="--vc:var(--c-sad)">
+        <div class="vq-label">藍色・憂傷跨頁｜允許脆弱</div>
+        <blockquote>「它像是雨天一樣顯得<em>既溫柔又十分不愉快</em>。」</blockquote>
+        <p>很少繪本會用「溫柔」來形容憂傷。它提醒大人：傷心並不是脆弱或愛哭，而是提醒我們停下來、安靜陪伴自己的雨天時刻。</p>
+      </article>
+
+      <article class="vq" style="--vc:var(--c-anger)">
+        <div class="vq-label">紅色・生氣跨頁｜看見界線</div>
+        <blockquote>「當你生氣時，你會想跺跺腳、大吼大叫，甚至大聲說：<em>『這是不公平的！』</em>」</blockquote>
+        <p>生氣背後往往藏著孩子對「公平」與「被尊重」的在意。共讀時不妨一起學紅妖怪跺腳，再練習用語言把哪裡不公平說清楚。</p>
+      </article>
+
+      <article class="vq" style="--vc:var(--c-calm)">
+        <div class="vq-label">綠色・平靜跨頁｜身體覺察</div>
+        <blockquote>「它像風飄過來的綠葉子一樣輕盈……你的呼吸會<em>很緩和、很平順</em>。」</blockquote>
+        <p>平靜不只是「安靜乖乖坐好」，而是身體舒坦、呼吸順暢的放鬆感。綠色吊床是午休收心與睡前共讀最棒的安定意象。</p>
+      </article>
+
+      <article class="vq" style="--vc:var(--c-love)">
+        <div class="vq-label">粉紅・愛心跨頁｜留白驚喜</div>
+        <blockquote>「但是……等等！還有一種心情被遺忘了！<em>會是哪一種心情呢？</em>」</blockquote>
+        <p>書本沒有直接寫出「愛」這個字，而是用滿天粉紅花瓣與愛心把答案交給孩子——有人說是愛、有人說是喜歡、有人說是想抱抱，每個答案都好動人。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #guides: TEACHERS & PARENTS ==================== -->
+<section id="guides" class="band paper">
+  <div class="wrap">
+    <div>
+      <div class="floor">給導師與家長｜到宣信圖書館帶班與共讀</div>
+      <h2>從親子床邊故事到國小課堂，都能這樣帶</h2>
+      <p class="lead">
+        宣信國小各班導師可透過校內場地預約系統預約「百齡圖書館」或「社區共讀站」帶班共讀，家長也能運用下方分齡步驟在家輕鬆陪伴。
+      </p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:14px;align-items:center">
+        <a class="docbtn" href="https://one.cy.edu.tw/web-classmgt/template/pub/pubmain.html?schno=203605" target="_blank" rel="noopener noreferrer">📅 開啟宣信國小場地預約系統 ↗</a>
+        <a class="docbtn" style="background:var(--gold-deep)" href="https://one.cy.edu.tw/203605/library" target="_blank" rel="noopener noreferrer">📚 查詢百齡圖書館館藏 ↗</a>
+      </div>
+      <p style="font-size:14px;color:var(--ink-soft);margin-top:6px">※ 以上兩項連結皆會另開新分頁，瀏覽或預約完成後直接關閉該分頁即可回到本導覽頁。</p>
+    </div>
+
+    <div id="path">
+      <h3 style="margin-bottom:14px">帶班與共讀五步驟</h3>
+      <div class="pathsteps">
+        <a class="pstep" href="#story">
+          <span class="pnum">1</span>
+          <b>掌握核心比喻</b>
+          <span>「整理罐子」而非「趕走壞情緒」</span>
+        </a>
+        <a class="pstep" href="#trailer">
+          <span class="pnum">2</span>
+          <b>播放立體書影片</b>
+          <span>先看翻頁導覽，決定停頓提問點</span>
+        </a>
+        <a class="pstep" href="#jars">
+          <span class="pnum">3</span>
+          <b>挑 1–2 罐深聊</b>
+          <span>依班上最近經驗挑重點情緒罐</span>
+        </a>
+        <a class="pstep" href="#tools">
+          <span class="pnum">4</span>
+          <b>體驗線上教具</b>
+          <span>留 10 分鐘玩翻翻卡、濃度計或慢呼吸</span>
+        </a>
+        <a class="pstep" href="#worksheet">
+          <span class="pnum">5</span>
+          <b>完成小罐學習單</b>
+          <span>畫出今日情緒罐，把方法帶回生活</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="rules">
+      <h3>共讀的四個溫柔原則</h3>
+      <ul>
+        <li><strong>沒有壞顏色：</strong>黃色、綠色很舒服，但藍色、紅色、黑色同樣是保護我們的重要訊號。</li>
+        <li><strong>允許混色存在：</strong>孩子可以同時「有點開心又有點緊張」，就像故事一開始交織的條紋一樣自然。</li>
+        <li><strong>先接納，再整理：</strong>當孩子真的正在生氣或傷心時，先陪著這隻妖怪待一會兒，不必急著要他立刻變綠色。</li>
+        <li><strong>尊重不說的權利：</strong>分享個人心情永遠採邀請制，不想說出口時，指一指顏色卡就已經很棒了。</li>
+      </ul>
+    </div>
+
+    <div id="gradepick" style="display:grid;gap:20px">
+      <div class="grades" role="tablist" aria-label="分齡共讀方案選擇">
+        <button class="gbtn" role="tab" aria-selected="true" data-grade="kinder">幼兒園・親子共讀</button>
+        <button class="gbtn" role="tab" aria-selected="false" data-grade="lower">低年級（一、二年級）</button>
+        <button class="gbtn" role="tab" aria-selected="false" data-grade="upper">中高年級（三至六年級）</button>
+      </div>
+
+      <div id="grade-panel" class="plan" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #volunteers: VOLUNTEERS (SYUAN-SIN GROUPS) ==================== -->
+<section id="volunteers" class="band paper2">
+  <div class="wrap">
+    <div>
+      <div class="floor">給志工｜宣信圖書館與共讀站展讀維護</div>
+      <h2>謝謝宣信志工夥伴一起守護書香空間</h2>
+      <p class="lead">
+        結合宣信國小百齡圖書館「圖書管理組、故事欣賞組、共讀站志工」日常運作，整理《顏色妖怪》主題書展與立體書借閱維護提醒。
+      </p>
+    </div>
+
+    <div class="three">
+      <article class="date-card">
+        <small>開館前與使用後</small>
+        <b>立體書溫柔檢查</b>
+        <ul>
+          <li>輕輕檢查《顏色妖怪》立體機關折頁與五罐拉頁是否順暢歸位。</li>
+          <li>確認繪本展示架封面朝外擺正，方便低年級一眼看見情緒主題書。</li>
+          <li>確認共讀站平板查詢檯電量與畫面停留在宣信圖書館或本頁首頁。</li>
+        </ul>
+      </article>
+      <article class="date-card">
+        <small>共讀站使用守則</small>
+        <b>閉館前五步驟</b>
+        <ul>
+          <li>確認館內圖書與繪本全數歸回原架位（共讀站書報禁止攜出）。</li>
+          <li>巡視個人置物櫃與閱讀桌面，協助保管遺留水壺或文具。</li>
+          <li>整齊排好椅凳與學習單色筆，關閉空調、燈光與門窗。</li>
+        </ul>
+      </article>
+      <article class="date-card">
+        <small>故事欣賞組・活動收件</small>
+        <b>說故事與學習單</b>
+        <ul>
+          <li>週五晨光「故事欣賞組」說完《顏色妖怪》後，可引導孩子比出今日心情顏色。</li>
+          <li>收齊班級「我的情緒小罐子」學習單，交回教務處設備組布置展示牆。</li>
+          <li>如需協助或場地聯繫，請洽教務處設備組（分機 2910–2912）。</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== #library: SYUAN-SIN LIBRARY REAL PHOTOS & INFO ==================== -->
+<section id="library" class="band paper">
+  <div class="wrap">
+    <div>
+      <div class="floor">櫃檯｜嘉義市宣信國小圖書館檔案與實景</div>
+      <h2>走進宣信百齡圖書館 ＆ 社區共讀站</h2>
+      <p class="lead">
+        嘉義市東區宣信國小擁有藏書豐富的「百齡圖書館」以及臨興業東路、融合在地設計美學的「宣信社區共讀站」，歡迎親師生與社區好鄰居一起在書海裡遇見溫柔的自己。
+      </p>
+    </div>
+
+    <div class="dates">
+      <article class="date-card">
+        <small>百齡圖書館・豐富館藏</small>
+        <b>37,119 冊</b>
+        <p>校內「百齡圖書館」提供館藏查詢、班級書箱、雜誌借閱與「我會找書」利用教育，每月全校借閱量逾三千七百冊，是孩子最愛流連的閱讀基地。</p>
+      </article>
+      <article class="date-card">
+        <small>社區共讀站・開放時間</small>
+        <b>09:00–16:00</b>
+        <p>學校上課日開放 <strong>09:00–12:00、14:00–16:00</strong>（寒暑假週二、四上班時間開放）。社區團體與民眾可向教務處（05-2223904 分機 2910–2912）預約登記。</p>
+      </article>
+      <article class="date-card">
+        <small>特色美學・SMART 壁畫</small>
+        <b>北極熊在森林</b>
+        <p>由校友藝術家 <strong>SMART（莊信棠）老師</strong> 繪製的「北極熊在森林」壁畫，將環保永續與繪本童趣融入閱讀空間，就像走進一座療癒的繪本美術館。</p>
+      </article>
+    </div>
+
+    <div class="two">
+      <figure class="photo-card crop169">
+        <button class="imgbtn" type="button" data-zoom="https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9149/598502/bc259729-0f58-4f41-82a5-915fa563dec3.jpg" data-cap="嘉義市宣信國小社區共讀站特色壁畫：校友藝術家 SMART（莊信棠）老師繪製的「北極熊在森林」巨幅插畫牆，成為館內最具代表性的閱讀風景。（圖片來源：嘉義市政府官方新聞稿）">
+          <img src="https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9149/598502/bc259729-0f58-4f41-82a5-915fa563dec3.jpg" alt="嘉義市宣信國小社區共讀站 SMART 北極熊森林壁畫實景" referrerpolicy="no-referrer">
+        </button>
+        <figcaption>宣信社區共讀站鎮館風景：校友藝術家 SMART 繪製的「北極熊在森林」大型繪本壁畫。</figcaption>
+      </figure>
+      <figure class="photo-card crop169">
+        <button class="imgbtn" type="button" data-zoom="https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9149/598502/7237f2f8-33be-4938-ae49-005e637fd3fa.jpg" data-cap="嘉義市宣信國小社區共讀站入口處：設有可愛的北極熊造型「宣信社區共讀站」發光招牌，歡迎校內師生與社區居民走進閱讀空間。（圖片來源：嘉義市政府官方新聞稿）">
+          <img src="https://icmp-ws.chiayi.gov.tw/001/Upload/399/relpic/9149/598502/7237f2f8-33be-4938-ae49-005e637fd3fa.jpg" alt="嘉義市宣信社區共讀站入口招牌與揭牌實景" referrerpolicy="no-referrer">
+        </button>
+        <figcaption>宣信社區共讀站入口：臨興業東路側的北極熊意象「宣信社區共讀站」燈箱招牌。</figcaption>
+      </figure>
+    </div>
+
+    <div class="two">
+      <figure class="photo-card crop169">
+        <button class="imgbtn" type="button" data-zoom="assets/book-cover.jpg" data-cap="《顏色妖怪 A pop-up book》繁體中文立體點讀有聲書（Anna Llenas 原著，華碩文化出版）。">
+          <img src="assets/book-cover.jpg" alt="《顏色妖怪》立體點讀書封面">
+        </button>
+        <figcaption>書本檔案：Anna Llenas《顏色妖怪》立體點讀有聲版（華碩文化，適讀年齡 3–10 歲）。</figcaption>
+      </figure>
+      <figure class="photo-card crop169">
+        <button class="imgbtn" type="button" data-zoom="https://www.sses.cy.edu.tw/uploads/1664283219445zECJIHSG.jpg" data-cap="嘉義市宣信國民小學校園景觀。（圖片來源：宣信國小官方網站 www.sses.cy.edu.tw）">
+          <img src="https://www.sses.cy.edu.tw/uploads/1664283219445zECJIHSG.jpg" alt="嘉義市宣信國小校園景觀" referrerpolicy="no-referrer">
+        </button>
+        <figcaption>嘉義市宣信國民小學綠意校園｜更多閱讀與共讀站最新公告請見 <a class="lib-link" href="https://www.sses.cy.edu.tw/" target="_blank" rel="noopener noreferrer">www.sses.cy.edu.tw ↗</a>。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="foot-medallion">
+    <img src="assets/vangogh-medallion.jpg" alt="梵谷星空風顏色妖怪抱著星光罐徽章">
+  </div>
+  <strong>每一種顏色都值得被看見，把情緒裝好，心就安穩了</strong>
+  <p>
+    嘉義市宣信國民小學圖書館（百齡圖書館・社區共讀站）｜《顏色妖怪》SEL 情緒繪本主題導讀<br>
+    學校官網：<a href="https://www.sses.cy.edu.tw/" target="_blank" rel="noopener noreferrer">www.sses.cy.edu.tw ↗</a>　｜　<a href="https://one.cy.edu.tw/203605/library" target="_blank" rel="noopener noreferrer">百齡圖書館館藏系統 ↗</a>　｜　<a href="https://one.cy.edu.tw/web-classmgt/template/pub/pubmain.html?schno=203605" target="_blank" rel="noopener noreferrer">場地預約系統 ↗</a>　｜　教務處設備組 05-2223904 分機 2910–2912
+  </p>
+</footer>
+
+<!-- ==================== FLOATING TOTOP & MOBILE TABBAR ==================== -->
+<button id="totop" type="button" aria-label="回到頂端">↑ 回到頂端</button>
+
+<div id="more" aria-label="更多頁面選單">
+  <a href="#story">繪本故事</a>
+  <a href="#trailer">立體書影片</a>
+  <a href="#tools">互動工作坊</a>
+  <a href="#storyflow">故事五幕</a>
+  <a href="#worksheet">學習單</a>
+  <a href="#voices">書頁金句</a>
+  <a href="#volunteers">給志工</a>
+  <a href="#library">宣信圖書館</a>
+</div>
+
+<nav id="tabbar" aria-label="行動版底部導覽">
+  <a href="#top" aria-current="true">首頁</a>
+  <a href="#jars">情緒罐</a>
+  <a href="#keys">五把鑰匙</a>
+  <a href="#guides">給導師</a>
+  <button id="more-btn" type="button" aria-expanded="false" aria-controls="more">更多</button>
+</nav>
+
+<!-- ==================== MODALS: #sd, #kd, #td ==================== -->
+<dialog id="sd" class="lightbox" aria-label="大圖檢視">
+  <div class="dlg-head">
+    <h3 id="sd-title">圖片細節檢視</h3>
+    <button class="dlg-close" type="button" data-close>關閉 ✕</button>
+  </div>
+  <div class="dlg-body" style="justify-items:center;text-align:center">
+    <img id="sd-img" src="" alt="" referrerpolicy="no-referrer" style="max-height:70vh;width:auto;border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.55)">
+    <p id="sd-cap" style="color:var(--on-night-soft);max-width:62ch;font-size:15.5px"></p>
+  </div>
+</dialog>
+
+<dialog id="kd" aria-label="心力量鑰匙介紹">
+  <div class="dlg-head">
+    <h3 id="kd-title">鑰匙介紹</h3>
+    <button class="dlg-close" type="button" data-close>關閉 ✕</button>
+  </div>
+  <div id="kd-body" class="dlg-body"></div>
+</dialog>
+
+<dialog id="td" aria-label="互動小活動">
+  <div class="dlg-head">
+    <h3 id="td-title">互動練習</h3>
+    <button class="dlg-close" type="button" data-close>關閉 ✕</button>
+  </div>
+  <div id="td-body" class="dlg-body"></div>
+</dialog>
+
+<script>
+/* ==================== DATA: SIX EMOTION JARS ==================== */
+const JARS = {
+  joy: {
+    code: '01 快樂罐｜黃色・像太陽與星星一樣閃耀',
+    short: '快樂',
+    color: 'var(--c-joy)',
+    img: 'assets/spread-joy.jpg',
+    where: '書頁意象：陽光拱橋、星星與散落的黃色圓片',
+    keyuse: '對應鑰匙：覺察之鑰・關係之鑰',
+    quote: '「快樂應該是這樣子的！它和太陽一樣，都會散發出黃色的光。它和星星一樣，會一閃一閃的，很迷人。」',
+    see: '嘴角上揚、眼神發亮、忍不住想笑、想跳一跳、想跑去跟身邊的人分享發生了什麼好事。',
+    need: '被看見、被一起慶祝，以及有人願意聽他說說「今天什麼事情讓他這麼開心」。',
+    think: '今天有沒有哪個瞬間讓你心裡亮起黃色的光？你想把這份快樂分給誰？',
+    speech: '「耶！我現在全身亮晶晶的，好像快要跳起來了！要不要聽我說一件超棒的事？」',
+    steps: [
+      '邀請孩子模仿黃妖怪高舉雙手、露齒微笑，感覺身體輕飄飄的樣子。',
+      '輪流說出一件「今天發光的小事」（再小的事都可以，例如吃到喜歡的點心）。',
+      '做一個「傳遞陽光」的擊掌動作，體驗快樂分享出去後會變雙倍！'
+    ],
+    flagKind: 'public',
+    flagText: '適合公開分享｜快樂說出來會感染身邊的人',
+    note: '提醒：如果孩子今天沒有覺得很快樂也沒關係，不需要勉強擠出笑容。',
+    tip: '共讀這頁時可以放慢節奏，帶孩子數數立體拱橋上有幾顆發光的黃色圓片，聯想梵谷星空裡閃耀的星光。'
+  },
+  sad: {
+    code: '02 憂傷罐｜藍色・像雨天一樣溫柔又不愉快',
+    short: '憂傷',
+    color: 'var(--c-sad)',
+    img: 'assets/spread-sadness.jpg',
+    where: '書頁意象：綿綿雨雲、垂落的藍白雨線與低頭坐著的小妖怪',
+    keyuse: '對應鑰匙：覺察之鑰・同理之鑰',
+    quote: '「那，『憂傷』又像什麼？它像是雨天一樣顯得既溫柔又十分不愉快。當你傷心時，你也許會想哭，會想一個人靜靜待著。」',
+    see: '肩膀垂下來、眼眶泛紅、動作變慢、不想說話，或者縮在椅子與角落裡想自己待一會兒。',
+    need: '不被急著講道理、不被說「這有什麼好哭的」，而是安靜的陪伴、一張衛生紙或一個溫暖擁抱。',
+    think: '當你覺得心裡下雨的時候，你希望旁邊的人做什麼，會讓你覺得比較安心？',
+    speech: '「我現在心裡下著毛毛雨，有點想哭，可以陪我安靜坐一下就好嗎？」',
+    steps: [
+      '輕輕摸一摸跨頁裡垂墜的雨絲，感受「下小雨」安靜而慢下來的節奏。',
+      '一起練習對傷心的朋友說一句溫柔的話：「沒關係，我陪你待一下。」',
+      '讓孩子選一個自己難過時最喜歡的「避雨小儀式」（抱娃娃、喝溫水、畫藍色的雲）。'
+    ],
+    flagKind: 'private',
+    flagText: '尊重隱私角落｜傷心時可以選擇安靜不說',
+    note: '界線提醒：哭泣是身體釋放壓力的自然方式，不需要要求孩子「馬上變開心」。',
+    tip: '引導孩子觀察書裡的小女孩這時候在做什麼——她沒有說教，只是靜靜坐在藍妖怪身旁陪伴。'
+  },
+  anger: {
+    code: '03 生氣罐｜紅色・正在燃燒的火紅火焰',
+    short: '生氣',
+    color: 'var(--c-anger)',
+    img: 'assets/spread-anger.jpg',
+    where: '書頁意象：噴發的鮮紅顏料、倒豎濃眉與張開大口的立體紅妖怪',
+    keyuse: '對應鑰匙：管理之鑰・關係之鑰',
+    quote: '「那『生氣』呢？它正燃燒著火紅的火焰。當你生氣時，你會想跺跺腳、大吼大叫，甚至大聲說：『這是不公平的！』」',
+    see: '眉頭緊皺、握緊拳頭、臉頰發燙、音量變大、想跺腳，覺得自己受了委屈或界線被侵犯。',
+    need: '先有一個不傷害彼此的安全空間把火氣降下來，接著被認真聽見「他覺得哪裡不公平」。',
+    think: '你的紅色妖怪通常住在身體哪裡（拳頭、肚子還是喉嚨）？有什麼方法能幫火焰安全變小？',
+    speech: '「吼！這真的太不公平了！我現在全身熱呼呼的，快要噴火啦！」',
+    steps: [
+      '一起用力握緊拳頭 3 秒感受「紅色的力氣」，再慢慢張開手指把火氣抖掉。',
+      '想像手裡拿著一碗熱呼呼的湯，長長吹氣降溫三次。',
+      '練習把吼叫翻譯成一句話：「我很生氣，因為＿＿＿，我希望＿＿＿。」'
+    ],
+    flagKind: 'private',
+    flagText: '安全冷靜優先｜生氣可以，但不能傷害自己或別人',
+    note: '安全原則：所有的情緒都被接納，但推打、摔東西的行為需要設下溫和而堅定的界線。',
+    tip: '這頁的立體紅妖怪非常有張力！孩子通常看到這頁會哈哈大笑，正好在輕鬆的氣氛中討論「生氣怎麼辦」。'
+  },
+  fear: {
+    code: '04 害怕罐｜黑色・躲在陰影裡的小小身影',
+    short: '害怕',
+    color: 'var(--c-fear)',
+    img: 'assets/spread-fear.jpg',
+    where: '書頁意象：層層疊疊的剪紙黑森林，與縮在樹影中間變得很小的灰黑妖怪',
+    keyuse: '對應鑰匙：覺察之鑰・選擇之鑰',
+    quote: '「像這樣子那就是『害怕』。它常常躲在黑色的陰影裡。當你害怕的時候，你會覺得你很渺小、很無助。害怕也使勇敢變得很困難。」',
+    see: '不敢靠近新環境、身體縮起來、緊抓大人衣角、眼神四處張望，或突然退縮說「我不要」。',
+    need: '安全感、可預期的步驟說明，以及大人承認「害怕很正常，勇敢並不是完全不害怕」。',
+    think: '有沒有什麼事曾讓你像小黑妖怪一樣覺得自己變好小？是什麼幫你跨出第一步的？',
+    speech: '「這裡暗暗的，樹枝看起來好高大……我可以牽著你的手再往前走嗎？」',
+    steps: [
+      '仔細找一找立體黑森林裡縮成小小一隻的妖怪，體驗「害怕會讓人覺得自己變渺小」。',
+      '請孩子把一件害怕的小事想像成黑夜裡的樹影，說出來就像點亮星光一樣照亮它。',
+      '一起想一個「小小勇敢任務」：不用一次做到滿分，只要先試一小步就好。'
+    ],
+    flagKind: 'private',
+    flagText: '保護脆弱心事｜害怕不需要被拿來開玩笑或比較',
+    note: '溫柔提醒：避免說「這麼大了還怕這個」，改成「我知道這對你來說有點可怕，我陪你一起看」。',
+    tip: '共讀時可以聯想《星空》的夜色——黑夜雖然暗，但只要有一顆小星星和陪伴的人，就能慢慢安心。'
+  },
+  calm: {
+    code: '05 平靜罐｜綠色・像微風飄過的綠葉般輕盈',
+    short: '平靜',
+    color: 'var(--c-calm)',
+    img: 'assets/spread-calm.jpg',
+    where: '書頁意象：微風吹拂的綠葉群、向日葵拼貼與悠閒躺在吊床上的綠妖怪',
+    keyuse: '對應鑰匙：管理之鑰・選擇之鑰',
+    quote: '「那『平靜』呢？它像風飄過來的綠葉子一樣輕盈。當你平靜時，你的呼吸會很緩和、很平順。你會感到無比舒坦愉悅。」',
+    see: '肩膀自然放下、眉心舒展、呼吸又長又穩、眼神柔和，能專注在眼前的呼吸或小事上。',
+    need: '一點不被打擾的留白時間，讓高速運轉的身體和大腦重新充電、回到平衡。',
+    think: '你在做什麼事情或待在哪個地方時，最容易變成躺在吊床上的綠妖怪？',
+    speech: '「呼——微風吹過來好舒服，聽著自己的呼吸聲，整個人都輕飄飄的。」',
+    steps: [
+      '請孩子把手輕放在肚子上，感覺吸氣時肚子像小氣球微微鼓起。',
+      '配合「吸氣 4 秒 → 慢慢吐氣 6 秒」做三次，讓肩膀像綠葉一樣輕輕垂下。',
+      '把這個「綠色吊床呼吸法」存進心裡，當紅色或黑色太大時就能拿出來用。'
+    ],
+    flagKind: 'public',
+    flagText: '全班／全家共練｜隨時都能一起做 1 分鐘慢呼吸',
+    note: '小技巧：在還沒生氣的時候先練習平靜呼吸，真正遇到狀況時孩子才記得起來！',
+    tip: '這頁的立體吊床真的可以輕輕晃動，非常適合作為共讀站收心或午休前的固定儀式。'
+  },
+  love: {
+    code: '06 愛心罐｜粉紅・藏在書末最溫暖的驚喜',
+    short: '愛心',
+    color: 'var(--c-love)',
+    img: 'assets/spread-love.jpg',
+    where: '書頁意象：滿天綻放的粉紅花瓣與冒出頭頂的小愛心，小女孩驚喜地看著粉紅妖怪',
+    keyuse: '對應鑰匙：同理之鑰・關係之鑰',
+    quote: '「但是……等等！還有一種心情被遺忘了！會是哪一種心情呢？」',
+    see: '臉紅紅的、心頭暖呼呼、想靠近信任的人、想給出一個擁抱，或想好好珍惜某個人事物。',
+    need: '被溫柔回應、感受到連結與歸屬，並知道「被愛」和「去愛」都讓世界更安全。',
+    think: '你猜粉紅色代表什麼感覺？在你身邊，誰或什麼事會讓你突然變成粉紅妖怪？',
+    speech: '「噗通噗通……心裡開出好多粉紅小花！好想給你一個大大的擁抱喔！」',
+    steps: [
+      '翻開這頁前先停頓一秒賣關子：「猜猜看，還有一種心情被忘記了，會是什麼顏色？」',
+      '邀請孩子說出自己對粉紅色的詮釋（愛、喜歡、感謝、害羞、幸福都對！）。',
+      '在共讀結束時，給彼此一個真實的擁抱、比個愛心，或說一句「謝謝你陪我看書」。'
+    ],
+    flagKind: 'public',
+    flagText: '溫暖收尾儀式｜用擁抱或一句謝謝結束共讀',
+    note: '原書巧思：作者刻意不把「愛」裝進罐子裡，因為愛本來就值得滿溢出來、分享給世界。',
+    tip: '不要急著替孩子公布答案！讓孩子先猜猜「這是哪種心情」，往往會聽見最純真動人的回答。'
+  }
+};
+
+/* ==================== DATA: 8 FLIP SCENARIOS ==================== */
+const FLIP_SCENARIOS = [
+  { id:1, title:'情境 1', text:'辛辛苦苦搭好的積木城堡，被同學不小心撞倒了，心裡熱熱的想大叫。', ans:'生氣', color:'var(--c-anger)', clue:'拳頭緊握、臉頰發燙、覺得好不公平。', help:'先深呼吸降溫，再說：「我搭了好久，撞倒讓我很生氣，我們可以一起重搭嗎？」' },
+  { id:2, title:'情境 2', text:'最喜歡的玩偶今天不見了，怎麼找都找不到，眼眶濕濕的想躲起來。', ans:'憂傷', color:'var(--c-sad)', clue:'聲音變小、眼淚快掉下來、想安靜待一下。', help:'允許自己難過一會兒，告訴信任的大人，請他們陪你一起找、或先抱抱你。' },
+  { id:3, title:'情境 3', text:'晚上關燈準備睡覺，窗簾被風吹得晃來晃去，覺得房間暗暗的好陌生。', ans:'害怕', color:'var(--c-fear)', clue:'縮在被窩裡、心跳加快、覺得自己變渺小。', help:'開一盞小夜燈看看窗簾原本的樣子，把怕怕的感覺說給家人聽，黑影就變小了。' },
+  { id:4, title:'情境 4', text:'練習好久的腳踏車今天終於放手騎出去了，風吹在臉上覺得整個人都在發光！', ans:'快樂', color:'var(--c-joy)', clue:'忍不住大笑、想跳起來、好想馬上分享。', help:'盡情慶祝這個發光時刻，把快樂分享給身邊一起努力的人！' },
+  { id:5, title:'情境 5', text:'下午在共讀站看完一本繪本，看著窗外微風和樹葉，覺得呼吸慢慢的、肩膀好放鬆。', ans:'平靜', color:'var(--c-calm)', clue:'呼吸平順、眉心舒展、感到輕盈舒坦。', help:'記住這個像躺在綠色吊床上的感覺，當心裡亂掉時可以回來找它。' },
+  { id:6, title:'情境 6', text:'下雨天忘了帶傘，好朋友二話不說撐起傘說「我們一起走」，心裡暖洋洋的。', ans:'愛心', color:'var(--c-love)', clue:'心頭暖暖的、嘴角微笑、想好好謝謝對方。', help:'把心裡的粉紅泡泡變成一句「謝謝你！」或一個溫暖的擁抱送出去。' },
+  { id:7, title:'情境 7', text:'明天就要第一次上台講故事，覺得既期待又有點肚子緊緊的。', ans:'害怕', color:'var(--c-fear)', clue:'其實是「黃色快樂＋黑色緊張」的混色妖怪！', help:'允許心裡同時有兩種顏色！跟自己說：「有點緊張很正常，我可以先練習念第一句。」' },
+  { id:8, title:'情境 8', text:'排隊等盪鞦韆等了好久，卻有人突然插隊先坐上去，忍不住想跺腳。', ans:'生氣', color:'var(--c-anger)', clue:'胸口悶熱、非常在意「公平」這件事。', help:'生氣提醒我們界線被踩到了！先穩住聲音，堅定地說：「是我先排隊的，請排後面。」' }
+];
+
+/* ==================== DATA: 8 ABC SCENARIOS ==================== */
+const ABC_SCENARIOS = [
+  { id:1, label:'情境 1｜畫畫畫歪了', a:'圖畫紙上一條線不小心畫歪了。', b:'「完了！整張圖都毀掉了，我什麼都畫不好！」（紅色＋藍色混在一起）', c:'「畫歪的線條說不定可以變成梵谷星空的漩渦！先深呼吸再試試看。」（回到綠色平靜）' },
+  { id:2, label:'情境 2｜朋友沒找我玩', a:'下課時，好朋友先跑去和別的同學玩鬼抓人。', b:'「他是不是討厭我了？我沒有朋友了……」（藍色憂傷變很大）', c:'「也許他只是剛好先看到那組人，我可以走過去問：『我也可以加入嗎？』」' },
+  { id:3, label:'情境 3｜考試少了一題', a:'考卷發下來，發現有一題粗心忘記寫。', b:'「我好笨喔，回家一定會被罵死！」（黑色害怕籠罩）', c:'「粗心代表我其實會寫，下次交卷前多留一分鐘檢查就能進步！」' },
+  { id:4, label:'情境 4｜輪流玩玩具', a:'弟弟一直搶我手上的恐龍玩具。', b:'「大人每次都只偏心弟弟，太不公平了！」（紅色火焰爆發）', c:'「我先冷靜說出規則：『我再玩五分鐘就換你，我們用計時器好不好？』」' },
+  { id:5, label:'情境 5｜第一次上台', a:'老師請我到前面分享今天的心得。', b:'「大家都在看我，萬一忘詞一定會被笑死！」（黑色陰影擴大）', c:'「緊張代表我想表現好，只要看兩個友善的同學，慢慢講完三句話就很棒了！」' },
+  { id:6, label:'情境 6｜下雨取消戶外課', a:'期待一週的操場活動因為大雨臨時改室內。', b:'「這週完全白期待了，今天是最糟的一天！」（藍色雨雲蓋住全部）', c:'「難過一下很正常；不過剛好可以到宣信社區共讀站看一本最喜歡的繪本！」' },
+  { id:7, label:'情境 7｜遊戲輸了', a:'桌遊最後一步踩到陷阱輸掉比賽。', b:'「不玩了！這遊戲好爛，每次都是我輸！」（紅色生氣滿出來）', c:'「輸掉真的有點不甘心，我先去喝口水冷靜一下，下次再挑戰！」' },
+  { id:8, label:'情境 8｜不小心打翻水', a:'吃飯時手肘一碰，水杯整杯翻在桌上。', b:'「糟糕我又闖禍了，我是個笨手笨腳的小孩！」（黑色＋藍色纏繞）', c:'「打翻水只是個小意外，趕快拿抹布擦乾淨就解決了，每個人都會不小心！」' }
+];
+
+/* ==================== DATA: 5 SEL KEYS DETAILS ==================== */
+const KEY_DETAILS = {
+  aware: {
+    title: '🔑 覺察之鑰｜自我覺察（Self-Awareness）',
+    img: 'assets/spread-tangled.jpg',
+    desc: '就像顏色妖怪醒來時渾身五顏六色，覺察的第一步不是立刻解決問題，而是停下來問自己：「我現在心裡住著什麼顏色？身體哪裡有感覺？」',
+    practice: '每天睡前或放學後，用 30 秒問孩子：「今天哪種顏色的妖怪來找你最久？」慢慢累積情緒詞彙。'
+  },
+  manage: {
+    title: '🔑 管理之鑰｜自我管理（Self-Management）',
+    img: 'assets/spread-calm.jpg',
+    desc: '當紅色火焰越燒越旺、或黑色陰影讓人發抖時，自我管理幫助我們找到回到「綠色平靜吊床」的路徑，讓情緒慢慢降溫。',
+    practice: '在平靜的時候就和孩子約定好 3 個「降溫小工具」（例如慢呼吸 3 次、喝口水、抱抱枕頭）。'
+  },
+  empathy: {
+    title: '🔑 同理之鑰｜社會覺察（Social Awareness）',
+    img: 'assets/spread-sadness.jpg',
+    desc: '書裡的小女孩一眼就看出妖怪今天心情亂糟糟，而且靜靜陪藍妖怪坐著。同理是練習從表情、語氣與動作，讀懂別人的情緒訊號。',
+    practice: '共讀每一頁時指著妖怪的眉毛、眼睛與姿勢問：「你怎麼知道他現在在生氣／傷心／害怕？」'
+  },
+  relate: {
+    title: '🔑 關係之鑰｜人際技巧（Relationship Skills）',
+    img: 'assets/spread-love.jpg',
+    desc: '把快樂分享給身邊的人、在混亂時接受朋友的幫忙、在最後給出粉紅色的溫柔，都是健康人際互動最美的樣子。',
+    practice: '練習「我訊息」三步驟：「我現在覺得（顏色／情緒），因為（事情），我希望（具體請求）。」'
+  },
+  choice: {
+    title: '🔑 選擇之鑰｜負責任的決定（Responsible Decision-Making）',
+    img: 'assets/spread-sorted-jars.jpg',
+    desc: '當五種情緒都回到各自的罐子裡，孩子就能更清楚地思考：「現在我有這個情緒，我可以選擇怎麼做，既照顧自己又不傷害別人？」',
+    practice: '遇到衝突過後，和孩子一起像分類罐子一樣回顧：「剛剛如果重來一次，我們還可以選哪一種做法？」'
+  }
+};
+
+/* ==================== DATA: WORKSHEET SWATCH TIPS ==================== */
+const SWATCH_TIPS = {
+  joy: '💛 黃色快樂罐引導句：「今天讓我想笑、想分享的小星星事件是＿＿＿，我要把這道光收進罐子裡，改天難過時再拿出來看！」',
+  sad: '💙 藍色憂傷罐引導句：「今天讓我心裡有點下雨的事情是＿＿＿，這時候我最需要＿＿＿陪我靜靜待一下。」',
+  anger: '❤️ 紅色生氣罐引導句：「今天讓火焰燒起來、我覺得不公平的事是＿＿＿；我可以先用＿＿＿幫身體安全降溫。」',
+  fear: '🖤 黑色害怕罐引導句：「今天讓我覺得自己變小小一隻的事情是＿＿＿；如果有一盞星夜手電筒，我希望＿＿＿陪我一起面對。」',
+  calm: '💚 綠色平靜罐引導句：「當我做＿＿＿這件事時，呼吸會變得像微風一樣輕盈舒坦，這是我的專屬綠色吊床！」',
+  love: '💗 粉紅愛心罐引導句：「今天心裡冒出暖暖粉紅泡泡的時刻是＿＿＿，我想對＿＿＿說一句謝謝或給一個擁抱！」'
+};
+
+/* ==================== DATA: 3 AGE/GRADE READING PLANS ==================== */
+const GRADE_PLANS = {
+  kinder: {
+    title: '幼兒園・親子共讀｜15–20 分鐘感官與色彩啟蒙',
+    intro: '3–6 歲孩子正處於建立情緒詞彙的黃金期。利用立體書誇張的視覺張力與肢體模仿，讓孩子用「身體」記住每種顏色的感覺。',
+    steps: [
+      { time:'0–3 分鐘｜翻開封面暖身', name:'猜猜四隻探頭的小妖怪', desc:'指著封面上紅、黃、綠、藍四隻妖怪的表情：「這隻眼睛睜大大的在幹嘛？這隻閉著眼睛抱著自己呢？」' },
+      { time:'3–10 分鐘｜立體跨頁共讀', name:'一邊翻頁、一邊演妖怪', desc:'讀到快樂一起跳、憂傷一起垂肩膀、生氣一起皺眉跺腳、害怕抱緊自己、平靜一起深呼吸。' },
+      { time:'10–15 分鐘｜分類罐子找一找', name:'幫五隻妖怪找到自己的罐子', desc:'拉動五個罐子上的小機關，請孩子配對顏色與表情，再揭曉最後一頁的粉紅驚喜！' },
+      { time:'15–20 分鐘｜溫柔收尾', name:'點點名：今天心裡有什麼顏色？', desc:'請孩子指一指今天來拜訪自己的顏色，給一個「粉紅愛心抱抱」結束共讀。' }
+    ],
+    accordions: [
+      { q:'親子提問口袋清單', a:'① 你覺得今天自己身上有幾種顏色？② 哪一頁的立體機關你最喜歡？③ 粉紅妖怪心裡開出愛心時，你在想誰？' },
+      { q:'延伸感官小遊戲', a:'準備 5–6 個透明小瓶子與彩色毛球（或皺紋紙球），每天放學回家陪孩子把「今天的心情顏色」丟進瓶子裡。' }
+    ],
+    prep: [
+      '先檢查立體書各頁折痕，放慢翻頁速度製造驚喜感',
+      '若使用點讀筆，可先讓孩子聽完原聲音效再補充對話',
+      '不必糾正孩子的顏色聯想，尊重他們獨特的感受',
+      '假日可帶孩子到宣信社區共讀站重溫這本繪本'
+    ]
+  },
+  lower: {
+    title: '低年級（一、二年級）｜40 分鐘宣信圖書館帶班體驗課',
+    intro: '結合生活課與閱讀課，帶全班走進宣信百齡圖書館或社區共讀站，從《顏色妖怪》認識五種基本情緒與身體線索，並運用線上翻翻卡與學習單練習「說出感受」。',
+    steps: [
+      { time:'0–5 分鐘｜暖身提問', name:'心情色彩預報', desc:'請學生舉出「今天來到共讀站的心情顏色」，老師示範分享自己可以是「兩種顏色混在一起」。' },
+      { time:'5–18 分鐘｜繪本導讀', name:'播放實拍影片或立體書共讀', desc:'逐頁停留在六個情緒罐，帶學生觀察立體頁中的線索（如紅焰、雨絲、黑森林），朗讀原書關鍵句。' },
+      { time:'18–28 分鐘｜線上教具互動', name:'全班共玩「混亂解線機」與「綠妖怪慢呼吸」', desc:'開啟本頁三樓的「情緒翻翻卡」挑 3–4 個校園情境討論，最後全班一起跟隨管理之鑰做三次慢呼吸。' },
+      { time:'28–38 分鐘｜學習單實作', name:'畫出「我的星夜情緒小罐子」', desc:'發下空白罐子學習單，請學生塗上這週最有感的情緒顏色，並畫出一個照顧自己的方法。' },
+      { time:'38–40 分鐘｜收尾歸納', name:'複習兩個核心約定', desc:'全班齊唸：「每種顏色都可以來，分開裝好就沒那麼難！」' }
+    ],
+    accordions: [
+      { q:'班級經營延伸用法', a:'在教室後方設置「今日心情罐」簽到區，讓孩子早上把名牌夾在對應顏色區，老師能快速覺察需要關心的孩子。' },
+      { q:'時間控管小提醒', a:'孩子對「生氣」與「害怕」通常有很多故事想分享，建議每頁請 2 位代表分享，至少留 10 分鐘操作教具與學習單。' }
+    ],
+    prep: [
+      '提前至宣信國小場地系統預約百齡圖書館或社區共讀站',
+      '測試投影機與本頁「顏色妖怪.mp4」影片音量',
+      '準備彩色筆、蠟筆與空白情緒罐學習單',
+      '預留 2 分鐘讓不願口頭分享的孩子用畫畫表達'
+    ]
+  },
+  upper: {
+    title: '中高年級（三至六年級）｜40 分鐘深度覺察與 ABC 轉念課',
+    intro: '中高年級學生常覺得繪本很可愛，卻更容易把焦慮、挫折或混合情緒悶在心裡。借用《顏色妖怪》與梵谷《星空》的色彩隱喻，帶出「情緒強度」與「ABC 轉念」練習。',
+    steps: [
+      { time:'0–6 分鐘｜破冰切入', name:'你的內心「星空調色盤」', desc:'提問：「長大以後，情緒還會只有單一顏色嗎？」請學生用比例畫出這週的心情調色盤（例如 40% 黃、35% 藍、25% 綠）。' },
+      { time:'6–15 分鐘｜繪本回顧與深挖', name:'聚焦「情緒歸位」與 0–5 強度分級', desc:'瀏覽立體書跨頁，討論為什麼作者說「沒混在一起時比較容易被理解」？並操作「顏色濃度計」0–5 分。' },
+      { time:'15–28 分鐘｜分組演練', name:'操作「ABC 換色轉盤」與「我訊息」', desc:'利用共讀站平板或分組抽取線上 ABC 情境，討論卡住的念頭（B）如何把顏色越塗越深，練習寫出新觀點（C）與「我訊息」。' },
+      { time:'28–37 分鐘｜靜心書寫', name:'寫一張給情緒妖怪的照顧備忘錄', desc:'請學生挑一種近期最困擾自己的顏色，寫下「它的 3 分黃燈訊號」與「三個專屬降溫行動」。' },
+      { time:'37–40 分鐘｜匿名分享與結語', name:'讀讀別人的顏色，知道自己不孤單', desc:'徵求自願者分享降溫小妙招，強調「覺察情緒，是照顧自己的第一步」。' }
+    ],
+    accordions: [
+      { q:'高年級深度思考題', a:'① 「生氣」底下常常藏著什麼別的顏色？（例如委屈的藍、擔心被看輕的黑）② 梵谷《星空》裡深藍與金黃交織，如果用一幅畫形容你這學期的心情，會有哪些顏色？' },
+      { q:'與綜合活動及百齡圖書館連結', a:'可銜接綜合活動「情緒管理」單元，課後直接於百齡圖書館借閱相關 SEL 情緒繪本與橋梁書。' }
+    ],
+    prep: [
+      '可善用宣信社區共讀站平板讓小組闖關「五把鑰匙小任務」',
+      '強調隱私保護：個人心情調色盤與備忘錄不強迫公開',
+      '準備便利貼，讓學生可匿名貼上「我的降溫妙招」',
+      '從百齡圖書館預借延伸情緒書單供課後借閱'
+    ]
+  }
+};
+
+/* ==================== RENDER SIX EMOTION JARS ==================== */
+const jarPanel = document.getElementById('jar-panel');
+const jarTabs = [...document.querySelectorAll('.plaque[data-jar]')];
+
+function renderJar(key) {
+  const d = JARS[key] || JARS.joy;
+  jarPanel.style.setProperty('--rc', d.color);
+  jarPanel.innerHTML = `
+    <div class="room-main">
+      <div class="room-art">
+        <button type="button" data-zoom="${d.img}" data-cap="${d.code} — ${d.quote}">
+          <img src="${d.img}" alt="${d.code}立體書跨頁">
+        </button>
+        <div class="zoom-hint">🔍 點擊圖片放大檢視真實立體書跨頁</div>
+      </div>
+      <div class="room-body">
+        <h3>${d.code}</h3>
+        <div class="room-meta">
+          <span class="where">${d.where}</span>
+          <span class="keyuse">${d.keyuse}</span>
+        </div>
+        <blockquote class="say">${d.quote}</blockquote>
+        <dl class="room-dl">
+          <div><dt>你可能看見</dt><dd>${d.see}</dd></div>
+          <div><dt>他可能需要</dt><dd>${d.need}</dd></div>
+          <div><dt>陪孩子想一想</dt><dd>${d.think}</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="act">
+      <div>
+        <div class="act-head">打開罐子互動｜1 至 2 分鐘共讀小活動</div>
+        <div class="act-open"><b>顏色妖怪說：</b>${d.speech}</div>
+        <ol class="act-steps">
+          ${d.steps.map((s,i)=>`<li><span class="num">${i+1}</span><span>${s}</span></li>`).join('')}
+        </ol>
+        <div class="act-meta-row">
+          <span class="act-flag" data-kind="${d.flagKind}">${d.flagText}</span>
+        </div>
+        <p class="act-note">${d.note}</p>
+        <details style="margin-top:12px">
+          <summary>師長與家長帶領小提醒</summary>
+          <p>${d.tip}</p>
+        </details>
+      </div>
+      <div class="act-sign">
+        <div class="act-sign-jar" data-label="${d.short}"></div>
+        <strong style="font-family:var(--ui);color:var(--gold);font-size:15px">${d.short}星夜罐</strong>
+        <small>把這個顏色安放在心裡的位置，需要時就能溫柔認出它。</small>
+      </div>
+    </div>
+  `;
+  jarTabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.jar === key)));
+}
+
+jarTabs.forEach(t => t.addEventListener('click', () => renderJar(t.dataset.jar)));
+document.querySelectorAll('[data-jump-jar]').forEach(a => {
+  a.addEventListener('click', () => renderJar(a.dataset.jumpJar));
+});
+renderJar('joy');
+
+/* ==================== WORKSHEET SWATCH STRIP ==================== */
+const swButtons = [...document.querySelectorAll('#swatch-strip .swatch')];
+const swTip = document.getElementById('swatch-tip');
+function selectSwatch(key) {
+  swTip.textContent = SWATCH_TIPS[key];
+  swButtons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.sw === key)));
+}
+swButtons.forEach(b => b.addEventListener('click', () => selectSwatch(b.dataset.sw)));
+selectSwatch('joy');
+
+/* ==================== GRADE / AGE GUIDE TABS ==================== */
+const gradePanel = document.getElementById('grade-panel');
+const gradeBtns = [...document.querySelectorAll('.gbtn[data-grade]')];
+function renderGrade(key) {
+  const g = GRADE_PLANS[key] || GRADE_PLANS.kinder;
+  gradePanel.innerHTML = `
+    <div class="plan-main">
+      <div>
+        <h3>${g.title}</h3>
+        <p style="color:var(--ink-soft);margin-top:8px">${g.intro}</p>
+      </div>
+      <ol class="flow">
+        ${g.steps.map(s=>`
+          <li>
+            <span class="ftime">${s.time}</span>
+            <b>${s.name}</b>
+            <p>${s.desc}</p>
+          </li>
+        `).join('')}
+      </ol>
+      ${g.accordions.map(a=>`
+        <details>
+          <summary>${a.q}</summary>
+          <p>${a.a}</p>
+        </details>
+      `).join('')}
+    </div>
+    <aside>
+      <h3>共讀前的小準備</h3>
+      <ul>
+        ${g.prep.map(p=>`<li>${p}</li>`).join('')}
+      </ul>
+    </aside>
+  `;
+  gradeBtns.forEach(b => b.setAttribute('aria-selected', String(b.dataset.grade === key)));
+}
+gradeBtns.forEach(b => b.addEventListener('click', () => renderGrade(b.dataset.grade)));
+renderGrade('kinder');
+
+/* ==================== HERO BELL CHIME ==================== */
+document.getElementById('bell').addEventListener('click', () => {
+  try {
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const now = ctx.currentTime;
+    [523.25, 659.25, 783.99, 1046.5].forEach((freq, idx) => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, now + idx * 0.07);
+      gain.gain.setValueAtTime(0.0001, now + idx * 0.07);
+      gain.gain.exponentialRampToValueAtTime(0.08, now + idx * 0.07 + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.07 + 0.7);
+      osc.connect(gain).connect(ctx.destination);
+      osc.start(now + idx * 0.07);
+      osc.stop(now + idx * 0.07 + 0.75);
+    });
+  } catch (e) {}
+  document.getElementById('jars').scrollIntoView({ behavior: 'smooth' });
+});
+
+/* ==================== DIALOG HELPERS & LIGHTBOX (#sd) ==================== */
+const sd = document.getElementById('sd');
+const kd = document.getElementById('kd');
+const td = document.getElementById('td');
+let breathTimer = null;
+
+function closeDialog(dlg) {
+  if (dlg === td && breathTimer) { clearInterval(breathTimer); breathTimer = null; }
+  dlg.close();
+}
+[sd, kd, td].forEach(dlg => {
+  dlg.querySelector('[data-close]').addEventListener('click', () => closeDialog(dlg));
+  dlg.addEventListener('click', e => { if (e.target === dlg) closeDialog(dlg); });
+  dlg.addEventListener('close', () => { if (dlg === td && breathTimer) { clearInterval(breathTimer); breathTimer = null; } });
+});
+
+document.addEventListener('click', e => {
+  const btn = e.target.closest('[data-zoom]');
+  if (!btn) return;
+  document.getElementById('sd-img').src = btn.dataset.zoom;
+  document.getElementById('sd-img').alt = btn.dataset.cap || '大圖檢視';
+  document.getElementById('sd-cap').textContent = btn.dataset.cap || '';
+  sd.showModal();
+});
+
+/* ==================== KEY DETAIL MODAL (#kd) ==================== */
+document.querySelectorAll('.kp[data-key]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const d = KEY_DETAILS[btn.dataset.key];
+    document.getElementById('kd-title').textContent = d.title;
+    document.getElementById('kd-body').innerHTML = `
+      <img src="${d.img}" alt="${d.title}" style="border-radius:14px;width:100%;max-height:300px;object-fit:cover;box-shadow:var(--shadow)">
+      <p style="font-size:16.5px;line-height:1.8">${d.desc}</p>
+      <div style="background:var(--card);padding:16px 18px;border-radius:14px;border-left:4px solid var(--orange)">
+        <strong style="font-family:var(--ui);color:var(--gold-deep);display:block;margin-bottom:4px">生活共讀小練習</strong>
+        <p style="color:var(--ink-soft)">${d.practice}</p>
+      </div>
+    `;
+    kd.showModal();
+  });
+});
+
+/* ==================== MISSIONS STATE ==================== */
+const MISSION_KEY = 'sses-color-monster-missions-v1';
+let completedMissions = new Set();
+try {
+  const saved = JSON.parse(localStorage.getItem(MISSION_KEY) || '[]');
+  if (Array.isArray(saved)) completedMissions = new Set(saved);
+} catch (e) {}
+
+function syncMissionsUI() {
+  document.getElementById('mission-progress').textContent = `已點亮 ${completedMissions.size} / 5 把鑰匙`;
+  document.querySelectorAll('.mk[data-mission]').forEach(btn => {
+    const isDone = completedMissions.has(btn.dataset.mission);
+    btn.classList.toggle('done', isDone);
+    btn.querySelector('.mk-cta').textContent = isDone ? '已點亮 ✓（再玩一次）' : '開始任務 →';
+  });
+}
+function completeMission(id) {
+  completedMissions.add(id);
+  try { localStorage.setItem(MISSION_KEY, JSON.stringify([...completedMissions])); } catch (e) {}
+  syncMissionsUI();
+}
+document.getElementById('mission-reset').addEventListener('click', () => {
+  completedMissions.clear();
+  try { localStorage.removeItem(MISSION_KEY); } catch (e) {}
+  syncMissionsUI();
+});
+syncMissionsUI();
+
+/* ==================== INTERACTIVE MODALS (#td) ==================== */
+const tdTitle = document.getElementById('td-title');
+const tdBody = document.getElementById('td-body');
+
+function openFlipTool(fromMission = false) {
+  td.classList.add('wide');
+  tdTitle.textContent = fromMission ? '同理之鑰｜猜猜妖怪怎麼了' : '混亂解線機｜情緒翻翻卡';
+  let current = FLIP_SCENARIOS[0];
+  let guess = '';
+
+  function render() {
+    tdBody.innerHTML = `
+      <p style="color:var(--ink-soft)">第一步：挑一張生活卡片 → 第二步：猜猜哪隻顏色妖怪跑來了 → 第三步：翻開卡片看線索！</p>
+      <div class="fgrid">
+        ${FLIP_SCENARIOS.map(s=>`
+          <button type="button" class="fcard-btn ${s.id===current.id?'active':''}" data-pick="${s.id}">
+            <small>${s.title}</small>
+            <span>${s.text.slice(0,22)}…</span>
+          </button>
+        `).join('')}
+      </div>
+      <div style="background:var(--card);padding:18px;border-radius:16px;display:grid;gap:14px;border:1px solid rgba(19,33,62,.14)">
+        <strong style="font-size:17.5px">${current.title}：${current.text}</strong>
+        <div class="chips">
+          ${['快樂','憂傷','生氣','害怕','平靜','愛心'].map(em=>`
+            <button type="button" class="chip ${guess===em?'sel':''}" data-guess="${em}">${em}</button>
+          `).join('')}
+        </div>
+        <div class="fc ${guess?'flipped':''}" id="flip-box">
+          <div class="fc-in">
+            <div class="fc-face fc-front">
+              <strong style="font-family:var(--ui);font-size:17px;color:var(--gold-deep)">點選上方任一情緒，就能翻開卡片看線索！</strong>
+              <span style="color:var(--ink-soft);font-size:14.5px">沒有標準答案，說出你的理由更棒喔。</span>
+            </div>
+            <div class="fc-face fc-back" style="border-color:${current.color}">
+              <div style="font-family:var(--ui);color:var(--gold);font-size:15px">
+                你猜的是「${guess || '—'}」｜書中常見對應：<strong>${current.ans}</strong>
+              </div>
+              <p style="font-size:15.5px;color:var(--on-night)"><b>身體線索：</b>${current.clue}</p>
+              <p style="font-size:15.5px;color:var(--on-night-soft)"><b>溫柔回應：</b>${current.help}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+    tdBody.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => {
+      current = FLIP_SCENARIOS.find(s => s.id === Number(b.dataset.pick));
+      guess = '';
+      render();
+    }));
+    tdBody.querySelectorAll('[data-guess]').forEach(b => b.addEventListener('click', () => {
+      guess = b.dataset.guess;
+      if (fromMission) completeMission('empathy');
+      render();
+    }));
+  }
+  render();
+  td.showModal();
+}
+
+function openGaugeTool() {
+  td.classList.remove('wide');
+  tdTitle.textContent = '顏色濃度計｜0–5 情緒罐感測器';
+  const colors = [
+    { key:'joy', name:'黃色・快樂', hex:'var(--c-joy)', levels:['0｜平平靜靜，還沒亮燈','1｜嘴角微微上揚的小確幸','2｜心情輕快，想哼首歌','3｜開心得想找朋友分享','4｜閃閃發光、快跳起來！','5｜滿出罐口的超級大陽光！'] },
+    { key:'sad', name:'藍色・憂傷', hex:'var(--c-sad)', levels:['0｜天空晴朗無雨','1｜心裡飄過一小朵雲','2｜有點失落、提不起勁','3｜眼眶濕濕的想靜一下','4｜雨勢變大，很需要陪伴','5｜滂沱大雨，請先抱抱我再慢慢說'] },
+    { key:'anger', name:'紅色・生氣', hex:'var(--c-anger)', levels:['0｜內心涼爽平靜','1｜覺得有點怪怪的不順心','2｜眉頭微皺，開始覺得不公平','3｜黃燈警戒！身體發熱，該先深呼吸','4｜火氣衝上來，快忍不住大吼了','5｜快滿出罐口！立刻暫停離開現場降溫'] },
+    { key:'fear', name:'黑色・害怕', hex:'var(--c-fear)', levels:['0｜覺得安全又自在','1｜有一點點好奇又猶豫','2｜肚子微微緊緊的','3｜想找熟悉的人牽牽手','4｜覺得自己變小了，不敢往前','5｜需要立刻打開星光、回到安心的陪伴裡'] },
+    { key:'calm', name:'綠色・平靜', hex:'var(--c-calm)', levels:['0｜節奏很快、還沒停下來','1｜開始感覺到自己的呼吸','2｜肩膀慢慢放鬆垂下來','3｜像微風吹過一樣順暢','4｜舒服得像躺在綠色吊床上','5｜完全安穩踏實、身心充滿電！'] },
+    { key:'love', name:'粉紅・愛心', hex:'var(--c-love)', levels:['0｜平靜的日常','1｜心裡閃過一絲甜甜的感覺','2｜覺得被溫柔對待好開心','3｜心頭暖呼呼，想道謝','4｜滿天小花綻放，想給個擁抱','5｜粉紅愛心滿溢出來分享給全世界！'] }
+  ];
+  let sel = colors[0];
+  let val = 3;
+
+  function render() {
+    tdBody.innerHTML = `
+      <p style="color:var(--ink-soft)">選一隻顏色妖怪，拖動下方拉桿看看 0 到 5 分不同強度時，身體會有什麼訊號。</p>
+      <div class="chips">
+        ${colors.map(c=>`<button type="button" class="chip ${c.key===sel.key?'sel':''}" data-gc="${c.key}">${c.name}</button>`).join('')}
+      </div>
+      <div class="gauge-box">
+        <div class="jar-meter">
+          <div class="jar-fill" style="--mc:${sel.hex};height:${val*18}%"></div>
+        </div>
+        <div style="display:grid;gap:12px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline">
+            <strong style="font-family:var(--ui);font-size:18px">${sel.name}</strong>
+            <span style="font-family:var(--serif);font-size:26px;font-weight:900;color:var(--gold-deep)">${val} / 5</span>
+          </div>
+          <input id="g-range" type="range" min="0" max="5" step="1" value="${val}">
+          <div style="padding:12px 14px;border-radius:12px;background:var(--paper);font-size:15.5px;color:var(--ink)">
+            ${sel.levels[val]}
+          </div>
+        </div>
+      </div>
+    `;
+    tdBody.querySelectorAll('[data-gc]').forEach(b => b.addEventListener('click', () => {
+      sel = colors.find(c => c.key === b.dataset.gc);
+      render();
+    }));
+    tdBody.querySelector('#g-range').addEventListener('input', e => {
+      val = Number(e.target.value);
+      render();
+    });
+  }
+  render();
+  td.showModal();
+}
+
+function openAbcTool() {
+  td.classList.add('wide');
+  tdTitle.textContent = 'ABC 換色轉盤｜換個眼光看事情';
+  let cur = ABC_SCENARIOS[0];
+  function render() {
+    tdBody.innerHTML = `
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+        <p style="color:var(--ink-soft)">先點「轉一轉」隨機抽一個生活事件，或直接點選下方 8 個情境。</p>
+        <button id="abc-spin" class="go" type="button">🎲 轉一轉隨機抽情境</button>
+      </div>
+      <div class="chips">
+        ${ABC_SCENARIOS.map(s=>`<button type="button" class="chip ${s.id===cur.id?'sel':''}" data-abc="${s.id}">${s.label}</button>`).join('')}
+      </div>
+      <div class="abc-grid">
+        <div class="abcc" style="--ac:var(--c-sad)">
+          <b>A｜發生了什麼事？</b>
+          <p>${cur.a}</p>
+        </div>
+        <div class="abcc" style="--ac:var(--c-anger)">
+          <b>B｜原本打結的念頭</b>
+          <p>${cur.b}</p>
+        </div>
+        <div class="abcc" style="--ac:var(--c-calm)">
+          <b>C｜換個顏色的眼光</b>
+          <p>${cur.c}</p>
+        </div>
+      </div>
+    `;
+    tdBody.querySelector('#abc-spin').addEventListener('click', () => {
+      const others = ABC_SCENARIOS.filter(s => s.id !== cur.id);
+      cur = others[Math.floor(Math.random() * others.length)];
+      render();
+    });
+    tdBody.querySelectorAll('[data-abc]').forEach(b => b.addEventListener('click', () => {
+      cur = ABC_SCENARIOS.find(s => s.id === Number(b.dataset.abc));
+      render();
+    }));
+  }
+  render();
+  td.showModal();
+}
+
+function openAwareMission() {
+  td.classList.remove('wide');
+  tdTitle.textContent = '覺察之鑰｜今天我是什麼顏色？';
+  const moodList = ['黃色・快樂','藍色・憂傷','紅色・生氣','黑色・害怕','綠色・平靜','粉紅・愛心'];
+  const bodyList = ['胸口暖暖的','肩膀緊緊的','臉頰熱熱的','肚子怪怪的','呼吸慢慢的','眼眶濕濕的'];
+  let pickedMoods = new Set(['黃色・快樂']);
+  let pickedBodies = new Set(['胸口暖暖的']);
+  let level = 3;
+  let saved = false;
+
+  function render() {
+    tdBody.innerHTML = `
+      <p style="color:var(--ink-soft)">可以選一種，也可以選好幾種混色！看看此刻哪隻妖怪正陪著你。</p>
+      <div>
+        <strong style="font-family:var(--ui);display:block;margin-bottom:8px">1. 今天心裡有哪些顏色？（可複選）</strong>
+        <div class="chips">
+          ${moodList.map(m=>`<button type="button" class="chip ${pickedMoods.has(m)?'sel':''}" data-mm="${m}">${m}</button>`).join('')}
+        </div>
+      </div>
+      <div>
+        <strong style="font-family:var(--ui);display:block;margin-bottom:8px">2. 身體現在有什麼感覺？（可複選）</strong>
+        <div class="chips">
+          ${bodyList.map(b=>`<button type="button" class="chip ${pickedBodies.has(b)?'sel':''}" data-mb="${b}">${b}</button>`).join('')}
+        </div>
+      </div>
+      <div>
+        <strong style="font-family:var(--ui);display:block;margin-bottom:6px">3. 這份感受現在有多強烈？ <span style="color:var(--gold-deep)">${level} / 5</span></strong>
+        <input id="aw-range" type="range" min="0" max="5" value="${level}">
+      </div>
+      <button id="aw-done" class="go" type="button">裝進今日心情罐，點亮覺察之鑰 ✨</button>
+      ${saved ? `
+        <div style="background:var(--night);color:var(--on-night);padding:16px 18px;border-radius:14px;border:1.5px solid var(--gold)">
+          <strong style="color:var(--gold);font-family:var(--ui)">✨ 覺察之鑰已點亮！</strong>
+          <p style="margin-top:6px;font-size:15px">你看見自己此刻有著「${[...pickedMoods].join('＋') || '安靜留白'}」，身體感覺「${[...pickedBodies].join('、') || '平平的'}」，強度 ${level}/5。願意停下來看看自己，就是最棒的第一步！</p>
+        </div>` : ''}
+    `;
+    tdBody.querySelectorAll('[data-mm]').forEach(b => b.addEventListener('click', () => {
+      pickedMoods.has(b.dataset.mm) ? pickedMoods.delete(b.dataset.mm) : pickedMoods.add(b.dataset.mm);
+      render();
+    }));
+    tdBody.querySelectorAll('[data-mb]').forEach(b => b.addEventListener('click', () => {
+      pickedBodies.has(b.dataset.mb) ? pickedBodies.delete(b.dataset.mb) : pickedBodies.add(b.dataset.mb);
+      render();
+    }));
+    tdBody.querySelector('#aw-range').addEventListener('input', e => { level = Number(e.target.value); render(); });
+    tdBody.querySelector('#aw-done').addEventListener('click', () => { saved = true; completeMission('aware'); render(); });
+  }
+  render();
+  td.showModal();
+}
+
+function openManageMission() {
+  td.classList.remove('wide');
+  tdTitle.textContent = '管理之鑰｜跟著綠妖怪慢呼吸';
+  tdBody.innerHTML = `
+    <p style="color:var(--ink-soft)">想像自己躺在星空下的綠色吊床上。按下開始，跟著圓圈慢慢「吸氣 4 秒、吐氣 6 秒」，完成 3 次就能點亮管理之鑰。</p>
+    <div class="breath-wrap">
+      <div id="br-circle" class="breath">準備好了</div>
+      <div id="br-status" style="font-family:var(--ui);font-weight:700;color:var(--gold-deep)">進度：0 / 3 次慢呼吸</div>
+      <button id="br-start" class="go" type="button">開始三次慢呼吸</button>
+    </div>
+  `;
+  const circle = tdBody.querySelector('#br-circle');
+  const status = tdBody.querySelector('#br-status');
+  const startBtn = tdBody.querySelector('#br-start');
+
+  startBtn.addEventListener('click', () => {
+    if (breathTimer) clearInterval(breathTimer);
+    startBtn.disabled = true;
+    startBtn.textContent = '呼吸進行中…';
+    let cycle = 1;
+    let sec = 0;
+
+    function tick() {
+      const phase = sec % 10;
+      if (phase === 0) {
+        circle.classList.remove('exhale');
+        circle.classList.add('inhale');
+      } else if (phase === 4) {
+        circle.classList.remove('inhale');
+        circle.classList.add('exhale');
+      }
+      if (phase < 4) {
+        circle.textContent = `吸氣 ${4 - phase}`;
+      } else {
+        circle.textContent = `吐氣 ${10 - phase}`;
+      }
+      status.textContent = `第 ${cycle} / 3 次慢呼吸`;
+      sec++;
+      if (sec % 10 === 0) {
+        if (cycle >= 3) {
+          clearInterval(breathTimer);
+          breathTimer = null;
+          circle.classList.remove('inhale','exhale');
+          circle.textContent = '好平靜 🌿';
+          status.textContent = '✨ 完成三次慢呼吸！管理之鑰已點亮！';
+          startBtn.disabled = false;
+          startBtn.textContent = '再練習一次';
+          completeMission('manage');
+        } else {
+          cycle++;
+        }
+      }
+    }
+    tick();
+    breathTimer = setInterval(tick, 1000);
+  });
+  td.showModal();
+}
+
+function openRelateMission() {
+  td.classList.remove('wide');
+  tdTitle.textContent = '關係之鑰｜把心情好好說出來';
+  const feelings = ['有點傷心（藍色）','有點生氣（紅色）','有點緊張（黑色）','很開心（黃色）'];
+  const reasons = ['我的積木被撞倒了','我覺得沒被聽見','接下來要上台報告','你願意分我一起玩'];
+  const hopes = ['你可以先陪我坐一下','我們一起想個公平的方法','你可以牽我的手幫我加油','我想把這份快樂分給你'];
+  let f = feelings[0], r = reasons[0], h = hopes[0];
+
+  function render() {
+    tdBody.innerHTML = `
+      <p style="color:var(--ink-soft)">點選三段積木，練習用溫柔的「我訊息」把心裡的顏色說給別人聽！</p>
+      <div>
+        <strong style="font-family:var(--ui);display:block;margin-bottom:6px">① 我現在覺得……</strong>
+        <div class="chips">${feelings.map(x=>`<button type="button" class="chip ${x===f?'sel':''}" data-rf="${x}">${x}</button>`).join('')}</div>
+      </div>
+      <div>
+        <strong style="font-family:var(--ui);display:block;margin-bottom:6px">② 因為……</strong>
+        <div class="chips">${reasons.map(x=>`<button type="button" class="chip ${x===r?'sel':''}" data-rr="${x}">${x}</button>`).join('')}</div>
+      </div>
+      <div>
+        <strong style="font-family:var(--ui);display:block;margin-bottom:6px">③ 我希望……</strong>
+        <div class="chips">${hopes.map(x=>`<button type="button" class="chip ${x===h?'sel':''}" data-rh="${x}">${x}</button>`).join('')}</div>
+      </div>
+      <div style="background:var(--night);color:var(--on-night);padding:18px;border-radius:16px;border:1.5px solid var(--gold)">
+        <small style="color:var(--aqua-light);font-family:var(--ui)">組裝完成的溫柔句：</small>
+        <p style="font-family:var(--serif);font-size:19px;margin-top:6px;color:#fff8e6">
+          「我現在覺得<span style="color:var(--gold)">${f}</span>，因為<span style="color:var(--gold)">${r}</span>，我希望<span style="color:var(--gold)">${h}</span>。」
+        </p>
+      </div>
+      <button id="rel-done" class="go" type="button">大聲唸一遍，點亮關係之鑰 ✨</button>
+    `;
+    tdBody.querySelectorAll('[data-rf]').forEach(b => b.addEventListener('click', () => { f = b.dataset.rf; render(); }));
+    tdBody.querySelectorAll('[data-rr]').forEach(b => b.addEventListener('click', () => { r = b.dataset.rr; render(); }));
+    tdBody.querySelectorAll('[data-rh]').forEach(b => b.addEventListener('click', () => { h = b.dataset.rh; render(); }));
+    tdBody.querySelector('#rel-done').addEventListener('click', () => {
+      completeMission('relate');
+      tdBody.querySelector('#rel-done').textContent = '✨ 關係之鑰已點亮！你把心情說得真清楚';
+    });
+  }
+  render();
+  td.showModal();
+}
+
+function openChoiceMission() {
+  td.classList.remove('wide');
+  tdTitle.textContent = '選擇之鑰｜幫妖怪把情緒收進罐子';
+  const items = [
+    { txt:'像太陽一樣發光，想跳起來跟朋友分享', ans:'快樂' },
+    { txt:'像細雨綿綿，想一個人靜靜待著流眼淚', ans:'憂傷' },
+    { txt:'像火紅火焰燃燒，覺得這是不公平的！', ans:'生氣' },
+    { txt:'躲在黑色陰影裡，覺得自己變得很渺小', ans:'害怕' },
+    { txt:'像微風吹過綠葉，呼吸緩和又平順', ans:'平靜' }
+  ];
+  let idx = 0;
+  let msg = '';
+
+  function render() {
+    if (idx >= items.length) {
+      completeMission('choice');
+      tdBody.innerHTML = `
+        <div class="sort-card">
+          <div style="font-size:36px">🎉</div>
+          <h3 style="color:var(--gold)">太棒了！五種情緒都回到專屬罐子了！</h3>
+          <p style="color:var(--on-night-soft)">就像故事裡說的：當情緒沒有混在一起時，就比較容易被理解，也更容易做出照顧自己與別人的選擇。</p>
+          <div style="color:var(--aqua-light);font-family:var(--ui);font-weight:700">✨ 選擇之鑰已點亮！</div>
+        </div>
+      `;
+      return;
+    }
+    const cur = items[idx];
+    tdBody.innerHTML = `
+      <p style="color:var(--ink-soft)">進度：第 ${idx + 1} / ${items.length} 團混亂情緒。點選正確的罐子把它收好！</p>
+      <div class="sort-card">
+        <small style="color:var(--aqua-light);font-family:var(--ui)">這團感受說：</small>
+        <strong style="font-family:var(--serif);font-size:21px;color:#fff8e6">「${cur.txt}」</strong>
+      </div>
+      <div class="chips" style="justify-content:center">
+        ${['快樂','憂傷','生氣','害怕','平靜'].map(jar=>`
+          <button type="button" class="chip" data-sort="${jar}">🫙 放進${jar}罐</button>
+        `).join('')}
+      </div>
+      ${msg ? `<p style="text-align:center;font-family:var(--ui);font-weight:700;color:var(--gold-deep)">${msg}</p>` : ''}
+    `;
+    tdBody.querySelectorAll('[data-sort]').forEach(b => b.addEventListener('click', () => {
+      if (b.dataset.sort === cur.ans) {
+        idx++;
+        msg = '收對囉！好清楚！';
+      } else {
+        msg = `再想想看喔～「${cur.txt.slice(0,10)}…」比較像哪一個罐子？`;
+      }
+      render();
+    }));
+  }
+  render();
+  td.showModal();
+}
+
+function openWorksheetModal() {
+  td.classList.remove('wide');
+  tdTitle.textContent = '學習單範本｜宣信國小《顏色妖怪》情緒小罐子';
+  tdBody.innerHTML = `
+    <div style="background:#fff;border:2px dashed var(--ink);border-radius:16px;padding:22px;display:grid;gap:14px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px;flex-wrap:wrap;gap:6px">
+        <strong style="font-family:var(--serif);font-size:20px">嘉義市宣信國小圖書館｜我的情緒小罐子</strong>
+        <span style="font-size:14px;color:var(--ink-soft)">班級／姓名：＿＿＿＿＿＿</span>
+      </div>
+      <div style="display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center">
+        <div style="height:175px;border:3px solid var(--ink);border-radius:16px 16px 28px 28px;position:relative;display:grid;place-items:center;text-align:center;padding:12px;color:var(--ink-soft);font-size:13.5px">
+          <div style="position:absolute;top:-14px;left:28px;right:28px;height:14px;background:#d6b078;border:2px solid var(--ink);border-radius:4px"></div>
+          在這裡塗上今天的心情顏色（可以像星空一樣混色喔！）
+        </div>
+        <div style="display:grid;gap:10px;font-size:15px">
+          <div><b>① 今天來拜訪我的顏色是：</b><br>□ 黃快樂　□ 藍憂傷　□ 紅生氣　□ 黑害怕　□ 綠平靜　□ 粉紅愛心</div>
+          <div><b>② 這隻妖怪住在我身體的哪裡？</b><br>＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div>
+          <div><b>③ 我想這樣溫柔照顧他：</b><br>＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div>
+        </div>
+      </div>
+    </div>
+    <button class="go" type="button" onclick="window.print()">🖨️ 列印這份學習單範本</button>
+  `;
+  td.showModal();
+}
+
+/* Tool & Mission bindings */
+document.querySelectorAll('[data-tool]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    if (btn.dataset.tool === 'flip') openFlipTool(false);
+    if (btn.dataset.tool === 'gauge') openGaugeTool();
+    if (btn.dataset.tool === 'abc') openAbcTool();
+  });
+});
+document.querySelectorAll('.mk[data-mission]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const m = btn.dataset.mission;
+    if (m === 'aware') openAwareMission();
+    if (m === 'manage') openManageMission();
+    if (m === 'empathy') openFlipTool(true);
+    if (m === 'relate') openRelateMission();
+    if (m === 'choice') openChoiceMission();
+  });
+});
+document.getElementById('open-ws-card').addEventListener('click', openWorksheetModal);
+
+/* ==================== SCROLL SPY, TOTOP & MOBILE MORE DRAWER ==================== */
+const totop = document.getElementById('totop');
+totop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+const navLinks = [...document.querySelectorAll('.nav-links a')];
+const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+window.addEventListener('scroll', () => {
+  totop.classList.toggle('show', window.scrollY > 480);
+  const y = window.scrollY + 140;
+  let activeId = '';
+  for (const s of sections) {
+    if (s.offsetTop <= y) activeId = s.id;
+  }
+  navLinks.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + activeId ? 'true' : 'false'));
+}, { passive: true });
+
+const moreBtn = document.getElementById('more-btn');
+const moreDrawer = document.getElementById('more');
+moreBtn.addEventListener('click', () => {
+  const open = moreDrawer.classList.toggle('open');
+  moreBtn.setAttribute('aria-expanded', String(open));
+});
+moreDrawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  moreDrawer.classList.remove('open');
+  moreBtn.setAttribute('aria-expanded', 'false');
+}));
+</script>
+</body>
+</html>
